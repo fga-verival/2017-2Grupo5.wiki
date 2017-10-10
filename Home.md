@@ -7,7 +7,7 @@ Grupo 05 - VeV 2017/2
 |Nome|Matrícula|
 |----|---------|
 |[Victor Arnaud](https://github.com/VictorArnaud)|13/0136484|
-|||
+|[Mariana Mendes](https://github.com/marimendes)|14/0154027|
 |||
 
 ## 2. Projeto
