@@ -6,7 +6,7 @@
 * [[Entrega01]]
 * [[Entrega02]]
 
-## Tarefas
+## Artefatos
 
 * [[Plano de Verificação e Validação]]
 * [[Processo de desenvolvimento]]
