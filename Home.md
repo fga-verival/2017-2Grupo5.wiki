@@ -22,6 +22,12 @@ Grupo 05 - VeV 2017/2
 * [[Entrega02]]
 * [[Apresentação02]]
 
-## 3. Tarefas
+## 3. Artefatos
 
-* [[Modelos de maturidade]]
+## Artefatos
+
+* [[Plano de Verificação e Validação]]
+* [[Processo de desenvolvimento]]
+* [[Processo de engenharia de requisitos]]
+* [[Plano de teste]]
+* [[Roteiro de teste]]
