@@ -27,5 +27,4 @@ Grupo 05 - VeV 2017/2
 * [[Plano de Verificação e Validação]]
 * [[Processo de desenvolvimento]]
 * [[Processo de engenharia de requisitos]]
-* [[Plano de teste]]
 * [[Roteiro de teste]]
