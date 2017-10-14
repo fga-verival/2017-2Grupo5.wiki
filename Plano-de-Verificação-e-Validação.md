@@ -53,7 +53,11 @@ Processo de verificação
 <a name="estaticas"></a>
 ## 4. Técnicas estáticas
 
-Contexto sobre as técnicas estáticas que serão aplicadas (Pair Review) e como serão aplicadas
+Contexto sobre as técnicas estáticas existentes
+
+## 4.1 Técnicas aplicadas.
+
+Referencial sobre o Pair Review
 
 <a name="dinamicas"></a>
 ## 5. Técnicas dinâmicas (plano de teste)
