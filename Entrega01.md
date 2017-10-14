@@ -1,7 +1,5 @@
 # Entrega 01
 
-O objetivo da entrega é apresentar a proposta inicial de pesquisa e desenvolvimento do trabalho de VeV.
-
 ## 1. Tema
 
 Plano de gerenciamento de V&V
