@@ -15,6 +15,7 @@
 1. <a href="#estaticas">Técnicas Estáticas.</a>
 1. <a href="#dinamicas">Técnicas Dinâmicas.</a>
 1. <a href="#processo">Processo de desenvolvimento real</a>
+1. <a href="#referencial">Referências</a>
 
 <a name="introducao"></a>
 ## 1. Introdução
@@ -133,3 +134,6 @@ Os testes deverão ser feitos utilizando máquinas virtuais para simular os ambi
 ## 6. Processo de desenvolvimento real com VeV
 
 FOTO DA MODELAGEM DO PROCESSO.
+
+<a name="referencial"></a>
+## 7. Referências
