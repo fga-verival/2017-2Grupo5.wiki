@@ -14,9 +14,9 @@ Criar um plano de Verificação e Validação para o contexto do Software PGTBL 
 
 ## 4. Questões de pesquisa
 
-RQ01: Como o MPS.Br ver o plano de Verificação e Validação?
+**RQ01**: Como o MPS.Br ver o plano de Verificação e Validação?
 
-RQ02: Quais são os principais conceitos envolvidos relacionados a técnicas estáticas e dinâmicas de V&V que pode ser aplicado dentro do contexto proposto?
+**RQ02**: Quais são os principais conceitos envolvidos relacionados a técnicas estáticas e dinâmicas de V&V que pode ser aplicado dentro do contexto proposto?
 
 ## 5. Referêncial Teórico
 
