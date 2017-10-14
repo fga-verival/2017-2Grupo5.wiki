@@ -25,6 +25,5 @@ Grupo 05 - VeV 2017/2
 ## 3. Artefatos
 
 * [[Plano de Verificação e Validação]]
-* [[Processo de desenvolvimento]]
-* [[Processo de engenharia de requisitos]]
+* [[Processo de desenvolvimento real]]
 * [[Roteiro de teste]]
