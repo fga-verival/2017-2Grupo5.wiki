@@ -86,7 +86,7 @@ Segue abaixo os tipos de testes a serem aplicados ao projeto.
 
 * **Não funcional**: Teste baseado em requisitos não funcionais, no caso, qualidade de código.
 
-Ambos os testes serão automatizados utilizando as ferramentas descritas na [sessão 4.2](#automatizado)
+Ambos os testes serão automatizados utilizando as ferramentas descritas na [sessão 5.4.2](#automatizado)
 
 ### 5.4 Recursos necessários e Técnicas
 
