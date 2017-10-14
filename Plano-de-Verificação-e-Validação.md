@@ -55,7 +55,7 @@ Processo de verificação
 
 Contexto sobre as técnicas estáticas existentes
 
-## 4.1 Técnicas aplicadas.
+### 4.1 Técnicas aplicadas.
 
 Referencial sobre o Pair Review
 
@@ -68,7 +68,7 @@ Testes têm como objetivo verificar dinamicamente o comportamento de um programa
 
 Este documento tem como objetivo dar a base para a criação dos casos de teste, definindo conceitos e estabelecendo ferramentas para a criação e execução dos casos de teste. Entre os conceitos temos: níveis de testes, tipos de testes, os recursos necessários e o ambiente.
 
-## 5.2 Níveis de teste
+### 5.2 Níveis de teste
 
 Definem o momento do ciclo de vida do software em que são realizados testes.
 
@@ -78,7 +78,7 @@ Definem o momento do ciclo de vida do software em que são realizados testes.
 
 * **Teste de Sistema**: 
 
-## 5.3 Tipos de testes
+### 5.3 Tipos de testes
 
 Segue abaixo os tipos de testes a serem aplicados ao projeto.
 
@@ -88,11 +88,11 @@ Segue abaixo os tipos de testes a serem aplicados ao projeto.
 
 Ambos os testes serão automatizados utilizando as ferramentas descritas na [sessão 4.2](#automatizado)
 
-## 5.4 Recursos necessários e Técnicas
+### 5.4 Recursos necessários e Técnicas
 
 Técnica é o processo que vai assegurar perfeito funcionamento de alguns aspectos de software ou de sua unidade.
 
-## 5.4.1 Técnicas
+#### 5.4.1 Técnicas
 
 * **Caixa preta**: 
 
@@ -102,14 +102,14 @@ Técnica é o processo que vai assegurar perfeito funcionamento de alguns aspect
 * **Análise de valor limite**: 
 
 <a name="automatizado"></a>
-## 5.4.2 Ferramentas
+#### 5.4.2 Ferramentas
 
 |Ferramenta|Definição|Aplicação|
 |----------|---------|---------|
 |Pytest|||
 |Codacy|||
 
-## 5.5 Ambiente de teste
+### 5.5 Ambiente de teste
 
 É uma organização específica de configurações de hardware, software e ambiente associadas necessárias à condução de testes precisos que permitam a avaliação dos Itens de Teste-alvo.
 
@@ -130,7 +130,7 @@ Técnica é o processo que vai assegurar perfeito funcionamento de alguns aspect
 
 Os testes deverão ser feitos utilizando máquinas virtuais para simular os ambientes.
 
-## 5.6 Produtos gerados
+### 5.6 Produtos gerados
 
 * **Documento de casos de teste**: são os roteiros de execução dos testes, usado para a criação dos testes no ambiente de teste automatizado.
 
