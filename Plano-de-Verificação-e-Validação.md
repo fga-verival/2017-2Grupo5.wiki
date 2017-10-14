@@ -14,7 +14,6 @@
 1. <a href="#validacao">Validação.</a>
 1. <a href="#estaticas">Técnicas Estáticas.</a>
 1. <a href="#dinamicas">Técnicas Dinâmicas.</a>
-1. <a href="#processo">Processo de desenvolvimento real</a>
 1. <a href="#referencial">Referências</a>
 
 <a name="introducao"></a>
@@ -134,10 +133,5 @@ Os testes deverão ser feitos utilizando máquinas virtuais para simular os ambi
 
 * **Documento de casos de teste**: são os roteiros de execução dos testes, usado para a criação dos testes no ambiente de teste automatizado.
 
-<a name="processo"></a>
-## 6. Processo de desenvolvimento real com VeV
-
-FOTO DA MODELAGEM DO PROCESSO.
-
 <a name="referencial"></a>
-## 7. Referências
+## 6. Referências
