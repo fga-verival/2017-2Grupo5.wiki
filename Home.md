@@ -13,15 +13,15 @@ Grupo 05 - VeV 2017/2
 
 ## 2. Projeto
 
-### 2.1 Entrega 01
+### 2.1 Primeira Entrega
 
-* [[Entrega01]]
-* [[Apresentação01]]
+* [[Entrega 01]]
+* [[Apresentação 01]]
 
-### 2.2 Entrega 02
+### 2.2 Segunda Entrega
 
-* [[Entrega02]]
-* [[Apresentação02]]
+* [[Entrega 02]]
+* [[Apresentação 02]]
 
 ## 3. Artefatos
 
