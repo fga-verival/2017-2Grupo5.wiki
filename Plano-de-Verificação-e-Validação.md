@@ -1,4 +1,4 @@
-# Plano de gerenciamento de verificação e validação
+# Plano de Gerenciamento de Verificação e Validação
 
 ## Histórico de versões
 
@@ -20,44 +20,98 @@
 <a name="introducao"></a>
 ## 1. Introdução
 
-Falar sobre o que é o plano de VeV e seus objetivos.
-
-Definir ambos os conceitos Verificação e Validação.
+O plano de Verificação e Validação (VeV) visa definir uma estratégia, infraestrutura necessária e as responsabilidades pelas atividades dentro do contexto de VeV. Tal plano aborda os processos de Verificação e Validação segundo a perspectiva modelo MPS-BR, juntamente com sua modelagem, além de técnicas estáticas de VeV (Inspeção, Peer-Review e Walkthrough) e dinâmicas (Plano de Teste).
+O modelo MPS baseia-se nos conceitos de maturidade e capacidade de processo para a avaliação e melhoria da qualidade e produtividade de software e serviços correlatos e também para a melhoria da qualidade e produtividade dos serviços prestados (MPS, 2012). 
+Dentro do MPS-BR os processos de verificação e validação estão dentro do nível D de maturidade (largamente definido). No caso da validação, são esperados sete resultados, enquanto que na verificação são apenas seis.
 
 <a name="verificacao"></a>
 ## 2. Verificação
 
-Referencial teorico sobre verificação.
+O processo Verificação trata de como avaliar produtos de trabalho e serviços, garantindo que atendam a seus requisitos, por meio da identificação dos itens a serem verificados, do planejamento da verificação de cada um destes itens e da execução da verificação conforme planejado ao longo do desenvolvimento do produto [SOFTEX, 2011].
+O propósito do processo Verificação é confirmar que cada serviço e/ou produto de trabalho do processo ou do projeto atende apropriadamente os requisitos especificados [Pressman, 1995].
+
 
 ### 2.1 Verificação no contexto MPS.Br
 
-Verificação no contexto do MPS.Br
+O guia MPS.BR atribui, conforme SOFTEX(2011), a verificação ao nível D de maturidade. De acordo com o guia, o propósito da Verificação consiste na confirmação do serviço ou processo de um trabalho do processo ou do projeto em conformidade com os requisitos especificados.
+	Os resultados esperados, descritos por SOFTEX(2011) para esse contexto, abrangem a identificação do produto de trabalho a ser verificado, o desenvolvimento e  a implementação de uma estratégia de verificação, identificação de critérios e procedimentos para verificação dos produtos de verificação e definição de um ambiente de verificação, execução de revisões por pares e testes, identificação e registro de defeitos e análise dos resultados e redirecionamento para as partes interessadas. 
+	O MPS.BR, segundo SOFTEX(2011), descreve ainda a capacidade dos processos associados ao nível de Verificação, por meio de atributos do processo. Dessa forma, o processo do nível D é executado com geração de resultados bem definidos (AP 1.1), é executado com gerenciado (AP 2.1), possui produtos de trabalhos gerenciados (AP 2.2), é definido (AP 3.1) e está implementado (AP 3.2).
+O nível D, Largamente Definido, portanto, indica que a Verificação no contexto do MPS.BR é um processo bem definido, que perpassa uma série de passos e revisões. 
 
 ### 2.2 Processo de verificação
 
-Processo de verificação
+O processo de verificação definido pelo MPS.BR, conforme SOFTEX(2011), precisa ser definido, executado sob gerenciamento e com geração de resultados bem definidos, está implementado, e possuir geração de resultados bem definidos.
+O processo é detalhado pelo guia, segundo o SOFTEX(2011), em 6 tarefas gerais:
+
+* VER 1: Identificar os produtos de trabalho a serem verificados.
+* VER 2: Desenvolver e implementar uma estratégia de verificação, com definição de um cronograma, revisores envolvidos, métodos para verificação e qualquer material a ser utilizado na verificação.
+* VER 3: Identificar critérios e procedimentos para verificação dos produtos de trabalho, além da definição do ambiente de verificação.
+* VER 4: Executar revisão por pares e testes e atividades de verificação.
+* VER 5: Identificar e registrar defeitos.
+* VER 6: Analisar os resultados gerados e encaminhar aos envolvidos.
+
 
 <a name="validacao"></a>
 ## 3. Validação
 
-Referencial teorico sobre validação
+O objetivo da validação é validar que um produto de software atenderá a seu objetivo quando colocado no ambiente para o qual foi desenvolvido [Sommerville, 2007].
+De forma geral o processo de validação tem seu foco em como avaliar a qualidade de um produto ou componente de produto, assegurando que os objetivos e ou necessidades dos clientes sejam atendidas quando colocado em seu ambiente de produção, ou seja, o objetivo da validação é garantir que o produto correto está sendo desenvolvido [SOFTEX, 2011].
+
 
 ### 3.1 Validação no contexto do MPS.Br
 
-Validação no contexto do MPS.Br
+O processo de Validação está incluído no MPS.Br, descrito por SOFTEX(2011), no mesmo nível em que o processo de Verificação, o nível D, Largamente Definido. O propósito do processo de validação confirmar  que  um  produto  ou  componente  do produto atenderá a seu uso pretendido quando colocado no ambiente para o qual foi desenvolvido (SOFTEX, 2011).
+	Os atributos de processos são semelhantes ao processo de Verificação, uma vez que todos os processos de um mesmo nível possuem as capacidades definidas por ele. Portanto, o processo é definido, executado sob gerenciamento e com geração de resultados bem definidos, está implementado, e possui geração de resultados bem definidos (SOFTEX, 2011).
+	As atividades dentro do processo de validação abrangem a identificação dos produtos a serem avaliados, desenvolvimento e implementação de estratégias de avaliação, identificação de critérios e procedimentos para avaliação de produtos, execução das atividades de validação, identificação e registro de problemas, análise de resultados e encaminhamento aos envolvidos, evidências de que o produto está pronto para uso (SOFTEX, 2011).
+
 
 ### 3.2 Processo de validação
 
-Processo de verificação
+O processo de validação definido pelo MPS.BR, conforme SOFTEX(2011), precisa ser definido, executado sob gerenciamento e com geração de resultados bem definidos, está implementado, e possuir geração de resultados bem definidos.
+O processo é detalhado pelo guia, segundo o SOFTEX(2011), em 7 tarefas gerais, como resultados esperados:
+
+* VER 1: Identificar os produtos de trabalho a serem validados.
+* VER 2: Desenvolver e implementar uma estratégia de validação, com definição de um cronograma, revisores envolvidos, métodos para verificação e qualquer material a ser utilizado na validação.
+* VER 3: Identificar critérios e procedimentos para verificação dos produtos de trabalho, além da definição do ambiente de verificação.
+* VER 4: Executar atividades de validação para garantir que o produto esteja pronto para ser disponibilizado em ambiente de uso.
+* VER 5: Identificar e registrar problemas.
+* VER 6: Analisar os resultados obtidos e encaminhar aos envolvidos.
+* VER 7: Obter evidências  de  que  os  produtos  de  software  desenvolvidos  estão prontos para o uso pretendido são fornecidas.
 
 <a name="estaticas"></a>
 ## 4. Técnicas estáticas
 
-Contexto sobre as técnicas estáticas existentes
+São métodos usados para garantir a qualidade do software que não necessita de uma versão executável do programa. Por este motivo podem ser utilizadas em todas as fases do desenvolvimento do software, pode verificar tanto o produto quanto o processo de software.
+As técnicas estáticas são utilizadas para Verificação de software, pois revelam se há correspondência entre o produto final e suas especificações, mas não são úteis para avaliar um software operacionalmente.
 
-### 4.1 Técnicas aplicadas.
+### 4.1 Principais métodos de Revisão Técnica 
 
-Referencial sobre o Pair Review
+#### 4.1.1 Inspeção
+A inspeção é um processo de revisão formal de software e corresponde a uma das mais  importantes atividades de Garantia de Qualidade de Software, sendo que o principal objetivo é descoberta antecipada de falhas, ou seja, produção de uma saída incorreta em relação à especificação, de modo que elas não se propaguem para o passo seguinte do processo de software.
+A inspeção visa encontrar erros lendo, entendendo o que o documento descreve e checando através de um checklist as propriedades de qualidade requeridas. É composta por seis fases, que são: 
+
+1. Planejamento; 
+2. Apresentação; 
+3. Preparação; 
+4. Reunião de Inspeção;
+5. Retrabalho e 
+6. Acompanhamento
+
+#### 4.1.2 Walkthrough
+
+Nesta técnica a revisão é feita através de uma execução passo a passo de um procedimento ou programa, porém realizada no papel. O objetivo é encontrar erros. Dura em média uma a duas horas.
+Envolve equipes pequenas de três a cinco pessoas, onde é feita uma simulação da execução por cada revisor, controlada um testador que durante a reunião disponibiliza um conjunto de casos de teste e monitora os resultados obtidos de cada revisor.
+
+#### 4.1.3 Peer-Review
+
+Veja o tópico 4.2.1 
+
+### 4.2 Técnicas aplicadas.
+####4.2.1 Peer-Review
+
+É uma técnica formal de inspeção de código realizada em pares de programadores com mesmo nível de conhecimento. O objetivo desta técnica é obter pontos de vista diferentes do desenvolvedor e revisar o material, a fim de encontrar problemas de qualidade. 
+Apenas um programa ou algumas funcionalidades são revisados de cada vez. Os resultados obtidos vão para um relatório para a revisão e se forem pertinentes passam para o relatório final oficial. Deve ser analisado o produto não o desenvolvedor.
+
 
 <a name="dinamicas"></a>
 ## 5. Técnicas dinâmicas (plano de teste)
@@ -106,8 +160,8 @@ Técnica é o processo que vai assegurar perfeito funcionamento de alguns aspect
 
 |Ferramenta|Definição|Aplicação|
 |----------|---------|---------|
-|Pytest|||
-|Codacy|||
+|Pytest|pytest é uma ferramenta de teste de Python com todas as características que ajuda a escrever melhores programas|Testes funcionais unitários|
+|Codacy|Ferramenta de revisão de código e monitoramento de qualidade de código |Análise estática|
 
 ### 5.5 Ambiente de teste
 
