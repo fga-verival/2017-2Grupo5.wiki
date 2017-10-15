@@ -107,7 +107,7 @@ Envolve equipes pequenas de três a cinco pessoas, onde é feita uma simulação
 Veja o tópico 4.2.1 
 
 ### 4.2 Técnicas aplicadas.
-####4.2.1 Peer-Review
+#### 4.2.1 Peer-Review
 
 É uma técnica formal de inspeção de código realizada em pares de programadores com mesmo nível de conhecimento. O objetivo desta técnica é obter pontos de vista diferentes do desenvolvedor e revisar o material, a fim de encontrar problemas de qualidade. 
 Apenas um programa ou algumas funcionalidades são revisados de cada vez. Os resultados obtidos vão para um relatório para a revisão e se forem pertinentes passam para o relatório final oficial. Deve ser analisado o produto não o desenvolvedor.
