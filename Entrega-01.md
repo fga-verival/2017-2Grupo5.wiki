@@ -1,4 +1,3 @@
-# Entrega 01
 
 ## 1. Tema
 
