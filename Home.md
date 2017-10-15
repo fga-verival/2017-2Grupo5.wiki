@@ -9,7 +9,7 @@ Grupo 05 - VeV 2017/2
 |[Victor Arnaud](https://github.com/VictorArnaud)|13/0136484|
 |[Mariana Mendes](https://github.com/marimendes)|14/0154027|
 |[Ricardo Canela](https://github.com/ricardocanela)|13/0132233|
-|||
+|[Gabriela Alves](https://github.com/gag2502)|15/0127006|
 
 ## 2. Projeto
 
