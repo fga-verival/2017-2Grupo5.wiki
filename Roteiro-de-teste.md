@@ -1,4 +1,4 @@
-# Casos de teste - Gabarito
+# Casos de teste 
 
 ## Teste de instalação
 
