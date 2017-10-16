@@ -70,13 +70,13 @@ O processo de Validação está incluído no MPS.Br, descrito por SOFTEX(2011), 
 O processo de validação definido pelo MPS.BR, conforme SOFTEX(2011), precisa ser definido, executado sob gerenciamento e com geração de resultados bem definidos, está implementado, e possuir geração de resultados bem definidos.
 O processo é detalhado pelo guia, segundo o SOFTEX(2011), em 7 tarefas gerais, como resultados esperados:
 
-* VER 1: Identificar os produtos de trabalho a serem validados.
-* VER 2: Desenvolver e implementar uma estratégia de validação, com definição de um cronograma, revisores envolvidos, métodos para verificação e qualquer material a ser utilizado na validação.
-* VER 3: Identificar critérios e procedimentos para verificação dos produtos de trabalho, além da definição do ambiente de verificação.
-* VER 4: Executar atividades de validação para garantir que o produto esteja pronto para ser disponibilizado em ambiente de uso.
-* VER 5: Identificar e registrar problemas.
-* VER 6: Analisar os resultados obtidos e encaminhar aos envolvidos.
-* VER 7: Obter evidências  de  que  os  produtos  de  software  desenvolvidos  estão prontos para o uso pretendido são fornecidas.
+* VAL 1: Identificar os produtos de trabalho a serem validados.
+* VAL 2: Desenvolver e implementar uma estratégia de validação, com definição de um cronograma, revisores envolvidos, métodos para verificação e qualquer material a ser utilizado na validação.
+* VAL 3: Identificar critérios e procedimentos para verificação dos produtos de trabalho, além da definição do ambiente de verificação.
+* VAL 4: Executar atividades de validação para garantir que o produto esteja pronto para ser disponibilizado em ambiente de uso.
+* VAL 5: Identificar e registrar problemas.
+* VAL 6: Analisar os resultados obtidos e encaminhar aos envolvidos.
+* VAL 7: Obter evidências  de  que  os  produtos  de  software  desenvolvidos  estão prontos para o uso pretendido são fornecidas.
 
 <a name="estaticas"></a>
 ## 4. Técnicas estáticas
