@@ -11,6 +11,7 @@ Grupo 05 - VeV 2017/2
 |[Ricardo Canela](https://github.com/ricardocanela)|13/0132233|
 |[Gabriela Alves](https://github.com/gag2502)|15/0127006|
 |[Jeferson Alves](https://github.com/Jefersonalves)|14/0042709|
+|[Gustavo Braz](https://github.com/gustavo2795)|14/0041478|
 
 ## 2. Projeto
 
