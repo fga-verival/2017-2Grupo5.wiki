@@ -6,7 +6,7 @@
 |:--:|:----:|:--------|:----------|
 |10/10/2017|0.1.0|Iniciando documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 |13/10/2017|0.1.0|inserindo ambiente|[Victor Arnaud](https://github.com/VictorArnaud)|
-|13/10/2017|0.2.0|criando plano de testes|[Victor Arnaud](https://github.com/VictorArnaud)|
+|13/10/2017|1.0.0|criando plano de testes|[Victor Arnaud](https://github.com/VictorArnaud)|
 
 ## Sumário
 
