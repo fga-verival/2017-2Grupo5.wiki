@@ -22,11 +22,11 @@ Plano de gerenciamento de V&V
 
 ### 2.2 Problema
 
-Existe inúmeros tipos de planos de gerênciamento, como Plano de recursos humanos, comunicação, entre outros. Porém é muito difícil encontrar um plano de Verificação e Validação que tenha todo o conceito de ambos bem aplicados a um contexto real.
+Em projetos ágeis a parte de verificação e validação não é documentada como um plano de gerenciamento, apesar de ser executado de maneira superficial dentro de metodologias como SCRUM e XP, tirando o foco dos gestores para uma das fases mais importantes do desenvolvimento do software, a fase de teste.
 
 ### 2.3 Objetivos
 
-Criar um plano de Verificação e Validação para o contexto do Software PGTBL - Plataforma gerenciadora de TBLs.
+Criar um plano de Verificação e Validação tendo como base o MPS.Br para o contexto do Software PGTBL - Plataforma gerenciadora de TBLs e documentar o roteiro de teste para sua implementação.
 
 ### 2.4 Questões de pesquisa
 
@@ -40,13 +40,14 @@ O referêncial teórico será inserido em um dos artefatos propostos: [[Plano de
 
 ### 2.6 Proposta de solução
 
-Criar um plano de V&V para o contexto do PGTBL.
+Criar um plano de V&V para o contexto do PGTBL e aplica-lo dentro do backend da aplicação, tendo um roteiro de teste com sua implementação para o bom funcionamento do software.
 
 ### 2.7 Artefatos propostos
 
 * [[Plano de Verificação e Validação]]
 * [[Processo de desenvolvimento real]]
 * [[Roteiro de teste]]
+* [[Cobertura de código]]
 
 ## 2.8 Artefatos aplicados
 
