@@ -7,6 +7,16 @@
 |10/10/2017|0.1.0|Iniciando documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 |13/10/2017|0.1.0|inserindo ambiente|[Victor Arnaud](https://github.com/VictorArnaud)|
 |13/10/2017|1.0.0|criando plano de testes|[Victor Arnaud](https://github.com/VictorArnaud)|
+|14/10/2017|1.0.1|Introdução|[Gabrieal Alves](https://github.com/gag2502)|
+|14/10/2017|1.0.2|Verificação|[Mariana Mendes](https://github.com/marimendes)|
+|14/10/2017|1.0.3|Verificação no contexto MPS.Br e Processo de Verificação|[Renata Souza]()|
+|14/10/2017|1.0.5|Validação|[Mariana Mendes](https://github.com/marimendes)|
+|14/10/2017|1.0.6|Validação no contexto MPS.Br e Processo de Validação|[Renata Souza]()|
+|14/10/2017|1.0.8|Técnicas estáticas e Técnicas dinâmicas (plano de teste)|[Gabrieal Alves](https://github.com/gag2502)|
+|14/10/2017|1.1.0|Referências|[Todos]()|
+
+
+
 
 ## Sumário
 
@@ -193,5 +203,11 @@ Os testes deverão ser feitos utilizando máquinas virtuais para simular os ambi
 <a name="referencial"></a>
 ## 6. Referências
 
-Myers, Glenford J., Tom Badgett, Todd M. Thomas, e Corey Sandler. 2004. The art of software testing. 2nd ed. Hoboken, N.J: John Wiley & Sons.
+* SOMMERVILLE, Ian. Engenharia de Software - 8ª Edição 2007;
+* PRESSMAN, Roger s. Engenharia de Software – 1995;
+* SOFTEX. Guia de Implementação – Parte 9: Implementação do MR-MPS - 2011;
+* MELO, Silvana  M. . Inspeção de software. Instituto de Computação e Matemática Computacional – Universidade de São Paulo, São Carlos;
+* Pytest. Disponível em: https://docs.pytest.org/en/latest/#. Acesso em: 15 de Outubro de 2017
+* Codacy. Disponível em: https://www.codacy.com/. Acesso em: 15 de Outubro de 2017
+
 
