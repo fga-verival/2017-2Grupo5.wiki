@@ -203,11 +203,15 @@ Os testes deverão ser feitos utilizando máquinas virtuais para simular os ambi
 <a name="referencial"></a>
 ## 6. Referências
 
+* Codacy. Disponível em: https://www.codacy.com/. Acesso em: 15 de Outubro de 2017
+* IEEE 2004;
+* MELO, Silvana  M. . Inspeção de software. Instituto de Computação e Matemática Computacional – Universidade de São Paulo, São Carlos;
+* MYERS, Glendford J. .The Art Of Software Testing. 2ª Edição 2004;
 * SOMMERVILLE, Ian. Engenharia de Software - 8ª Edição 2007;
 * PRESSMAN, Roger s. Engenharia de Software – 1995;
-* SOFTEX. Guia de Implementação – Parte 9: Implementação do MR-MPS - 2011;
-* MELO, Silvana  M. . Inspeção de software. Instituto de Computação e Matemática Computacional – Universidade de São Paulo, São Carlos;
 * Pytest. Disponível em: https://docs.pytest.org/en/latest/#. Acesso em: 15 de Outubro de 2017
-* Codacy. Disponível em: https://www.codacy.com/. Acesso em: 15 de Outubro de 2017
+* SOFTEX. Guia de Implementação – Parte 9: Implementação do MR-MPS - 2011;
+
+
 
 
