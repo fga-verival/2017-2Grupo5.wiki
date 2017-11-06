@@ -54,6 +54,6 @@ Criar um plano de V&V para o contexto do PGTBL e aplica-lo dentro do backend da 
 * [[Roteiro de teste]]
 * [[Cobertura de código]]
 
-## 2.8 Artefatos aplicados
+### 2.8 Artefatos aplicados
 
 Serão criados todos os artefatos acima até a data final do projeto.
