@@ -1,11 +1,107 @@
-# Casos de teste 
+# Índice
 
 ## Teste de instalação
 
+* [TC01 - Teste de instalação automatizada](#tc01---teste-de-instalação-automatizada)
+
+## Testes unitários
+
+### Contas
+
+* Model
+  * [TC02 - Nome completo do usuário](#tc02---nome-completo-do-usuário)
+  * [TC03 - Nome curto do usuário](#tc03---nome-curto-do-usuário)
+  * [TC04 - Professor ou Aluno](#tc04---professor-ou-aluno)
+* Registrar usuário
+  * [TC05 - Cria um novo usuário professor](#tc05---cria-um-novo-usuário-professor)
+  * [TC06 - Cria um novo usuário aluno](#tc06---cria-um-novo-usuário-aluno)
+  * [TC07 - Email invalido](#tc07---email-invalido)
+  * [TC08 - Email já existe](#tc08---email-já-existe)
+  * [TC09 - Senha invalida](#tc09---senha-invalida)
+* Editar usuário
+  * [TC10 - Atualizar usuário com sucesso](#tc10---atualizar-usuário-com-sucesso)
+  * [TC11 - Atualizar email com email de usuário já existente](#tc11---atualizar-email-com-email-de-usuário-já-existente)
+  * [TC12 - Atualizar email invalido](#tc12---atualizar-email-invalido)
+  * [TC13 - Tentar atualizar os dados de outro usuário](#tc13---tentar-atualizar-os-dados-de-outro-usuário)
+  * [TC14 - URL invalida](#tc14---url-invalida)
+* Visualizar dados
+  * [TC15 - Visualizar seu proprio perfil](#tc15---visualizar-seu-proprio-perfil)
+  * [TC16 - Visualizar perfil de outro usuário](#tc16---visualizar-perfil-de-outro-usuário)
+  * [TC17 - Url invalida](#tc17---url-invalida)
+* Deletar usuário
+  * [TC18 - Deletar usuário com sucesso](#tc18---deletar-usuário-com-sucesso)
+  * [TC19 - Deletar outro usuário](#tc19---deletar-outro-usuário)
+  * [TC20 - Url invalida](#tc20---url-invalida)
+* Atualizar senha
+  * [TC21 - Atualizar a senha com sucesso](#tc21---atualizar-a-senha-com-sucesso)
+  * [TC22 - Erro na senha anterior](#tc22---erro-na-senha-anterior)
+  * [TC23 - Erro na confirmação da nova senha](#tc23---erro-na-confirmação-da-nova-senha)
+  * [TC24 - Tentar atualizar a senha de outro usuario](#tc24---tentar-atualizar-a-senha-de-outro-usuario)
+  * [TC25 - URL de edição de senha invalida](#tc25---url-de-edição-de-senha-invalida)
+* Login (TODO)
+  * [TC26 - Usuário logado](#tc26---usuário-logado)
+  * [TC27 - Usuário não logado](#tc27---usuário-não-logado)
+
+### Turmas (DOING)
+
+* Criar turma
+  * [TC28 - Criar turma](#tc28---criar-turma)
+  * [TC29 - Criação inválida de turma sem posse da disciplina](#tc29---criação-inválida-de-turma-sem-posse-da-disciplina)
+  * [TC30 - Criação inválida de turma por estudante](#tc30---criação-inválida-de-turma-por-estudante)
+  * [TC31 - Criação inválida de turma por usuário não logado](#tc31---criação-inválida-de-turma-por-usuário-não-logado)
+  * [TC32 - Criação inválida de turma com título inválido](#tc32---criação-inválida-de-turma-com-título-inválido)
+  * [TC33 - Criação inválida de turma com senha inválida](#tc33---criação-inválida-de-turma-com-senha-inválida)
+  * [TC34 - Criar turma válida vazia](#tc34---criar-turma-válida-vazia)
+  * [TC35 - Criação inválida de turma com limite de alunos igual a zero](#tc35---criação-inválida-de-turma-com-limite-de-alunos-igual-a-zero)
+  * [TC36 - Criação inválida de turma com limite de alunos negativo](#tc36---criação-inválida-de-turma-com-limite-de-alunos-negativo)
+  * [TC37 - URL inválida para criar turma](#tc37---url-inválida-para-criar-turma)
+* Deletar turma
+  * [TC38 - Deletar turma](#tc38---deletar-turma)
+  * [TC39 - Deleção inválida de turma sem posse da disciplina](#tc39---deleção-inválida-de-turma-sem-posse-da-disciplina)
+  * [TC40 - Deleção inválida de turma por estudante](#tc40---deleção-inválida-de-turma-por-estudante)
+  * [TC41 - Deleção inválida de turma por usuário não logado](#tc41---deleção-inválida-de-turma-por-usuário-não-logado)
+  * [TC42 - Turma não encontrada para deletar](#tc42---turma-não-encontrada-para-deletar)
+* Visualizar turma
+  * [TC43 - Listar turmas por usuário não logado](#tc43---listar-turmas-por-usuário-não-logado)
+  * [TC44 - Listar turmas por estudante logado](#tc44---listar-turmas-por-estudante-logado)
+  * [TC45 - Listar turmas com URL inválida](#tc45---listar-turmas-com-url-inválida)
+  * [TC46 - Visualizar própria turma](#tc46---visualizar-própria-turma)
+  * [TC47 - Visualizar turma por usuário não logado](#tc47---visualizar-turma-por-usuário-não-logado)
+  * [TC48 - Visualizar turma por estudante logado](#tc48---visualizar-turma-por-estudante-logado)
+  * [TC49 - Visualizar turma de outro professsor](#tc49---visualizar-turma-de-outro-professsor)
+  * [TC50 - Visualizar turma com URL inválida](#tc50---visualizar-turma-com-url-inválida)
+* Editar turma
+  * [TC51 - Editar própria turma](#tc51---editar-própria-turma)
+  * [TC52 - Edição inválida de turma por usuário não logado](#tc52---edição-inválida-de-turma-por-usuário-não-logado)
+  * [TC53 - Edição inválida de turma por estudante](#tc53---edição-inválida-de-turma-por-estudante)
+  * [TC54 - Edição inválida de turma sem posse da turma](#tc54---edição-inválida-de-turma-sem-posse-da-turma)
+  * [TC55 - Edição inválida de turma não encontrada](#tc55---edição-inválida-de-turma-não-encontrada)
+  * [TC56 - Edição inválida de turma com título inválido](#tc56---edição-inválida-de-turma-com-título-inválido)
+  * [TC57 - Edição inválida de turma com limite de estudantes negativo](#tc57---edição-inválida-de-turma-com-limite-de-estudantes-negativo)
+  * [TC58 - Edição inválida de turma com limite de estudantes igual a zero](#tc58---edição-inválida-de-turma-com-limite-de-estudantes-igual-a-zero)
+  * [TC59 - Editar turma sem estudantes](#tc59---editar-turma-sem-estudantes)
+
+### Core (TODO)
+
+* Criar notícia
+* Deletar notícia
+* Visualizar notícia
+* Editar notícia
+
+### Disciplinas (TODO)
+
+* Criar disciplina
+* Deletar disciplina
+* Visualizar disciplina
+* Editar disciplina
+
+# Casos de teste
+
+#### TC01 - Teste de instalação automatizada
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC01: Teste de instalação automatizada</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>Verificar se o software é instalado de forma automatizada sob as seguintes condições: nova instalação, atualização ou instalação personalizada</td>
@@ -62,12 +158,15 @@
   </tr>
 </table>
 
-## Testes unitários
+## Contas
+
+### Model
+
+##### TC02 - Nome completo do usuário
+
+[Clique aqui para voltar ao índice](#Índice)
 
 <table>
-  <tr>
-    <td colspan="2"><b>TC02: Nome completo do usuário</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é verificar a utilizada da função get_full_name() que irá imprimir o nome completo do usuário.
@@ -133,10 +232,11 @@
   </tr>
 </table>
 
+#### TC03 - Nome curto do usuário
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC03: Nome curto do usuário</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é verificar a utilizada da função get_short_name() que irá imprimir o nome curto do usuário (primeiro e último nome).
@@ -202,10 +302,11 @@
   </tr>
 </table>
 
+#### TC04 - Professor ou Aluno
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC04: Professor ou Aluno</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é verificar a utilizada da função is_teacher() que irá verificar se o usuário do sistema é um professor ou aluno.
@@ -273,10 +374,11 @@
 
 ### Registrar usuário
 
+#### TC05 - Cria um novo usuário professor
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC05: Cria um novo usuário professor</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é cadastrar um usuário professor com sucesso.
@@ -351,10 +453,11 @@
   </tr>
 </table>
 
+#### TC06 - Cria um novo usuário aluno
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC06: Cria um novo usuário aluno</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é cadastrar um usuário aluno com sucesso.
@@ -430,10 +533,11 @@
   </tr>
 </table>
 
+#### TC07 - Email invalido
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC07: Email invalido</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é tentar cadastrar um usuário aluno com email invalido.
@@ -509,10 +613,11 @@
   </tr>
 </table>
 
+#### TC08 - Email já existe
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC08: Email já existe</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é tentar cadastrar um usuário aluno com email que já existe no sistema.
@@ -588,10 +693,11 @@
   </tr>
 </table>
 
+#### TC09 - Senha invalida
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC09: Senha invalida</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é tentar cadastrar um usuário aluno com a senha invalida.
@@ -668,10 +774,11 @@
 
 ### Editar usuário
 
+#### TC10 - Atualizar usuário com sucesso
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC10: Atualizar usuário com sucesso.</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é conseguir atualizar os dados pessoais do usuário com sucesso.
@@ -738,10 +845,11 @@
   </tr>
 </table>
 
+#### TC11 - Atualizar email com email de usuário já existente
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC11: Atualizar email com email de usuário já existente</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é tentar atualizar o email com um email já existente.
@@ -809,10 +917,11 @@
   </tr>
 </table>
 
+#### TC12 - Atualizar email invalido
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC12: Atualizar email invalido</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é tentar atualizar o email deixando em branco.
@@ -879,10 +988,11 @@
   </tr>
 </table>
 
+#### TC13 - Tentar atualizar os dados de outro usuário
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC13: Tentar atualizar os dados de outro usuário</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é tentar atualizar os dados de outro usuário.
@@ -944,10 +1054,11 @@
   </tr>
 </table>
 
+#### TC14 - URL invalida
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC14: URL invalida</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é tentar editar informações em uma URL invalida.
@@ -1011,11 +1122,11 @@
 
 ### Visualizar dados
 
+#### TC15 - Visualizar seu proprio perfil
+
+[Clique aqui para voltar ao índice](#Índice)
 
 <table>
-  <tr>
-    <td colspan="2"><b>TC15: Visualizar seu proprio perfil</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é visualizar o próprio perfil.
@@ -1080,11 +1191,11 @@
   </tr>
 </table>
 
+#### TC16 - Visualizar perfil de outro usuário
+
+[Clique aqui para voltar ao índice](#Índice)
 
 <table>
-  <tr>
-    <td colspan="2"><b>TC16: Visualizar perfil de outro usuário</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é visualizar o próprio perfil de outro usuário.
@@ -1151,10 +1262,11 @@
   </tr>
 </table>
 
+#### TC17 - Url invalida
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC17: Url invalida</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é tentar acessar o perfil com uma url invalida.
@@ -1217,10 +1329,11 @@
 
 ### Deletar usuário
 
+#### TC18 - Deletar usuário com sucesso
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC18: Deletar usuário com sucesso.</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é deletar um usuário do sistema com sucesso.
@@ -1283,10 +1396,11 @@
   </tr>
 </table>
 
+#### TC19 - Deletar outro usuário
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC19: Deletar outro usuário.</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é tentar deletar um usuário do sistema que não é o seu.
@@ -1349,10 +1463,11 @@
   </tr>
 </table>
 
+#### TC20 - Url invalida
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC20: Url invalida.</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é tentar deletar um usuário acessando uma url invalida.
@@ -1386,7 +1501,7 @@
     <td>Pré-Condições</td>
     <td>
       <ul>
-        <li>Usuário dentro da url invalida.</li>
+        <li>Usuário dentro da url invalida</li>
         <li>Quantidade de usuário: 5</li>
       </ul>
     </td>
@@ -1417,10 +1532,11 @@
 
 ### Atualizar senha
 
+#### TC21 - Atualizar a senha com sucesso
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC21: Atualizar a senha com sucesso</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é conseguir atualizar a senha do usuário com sucesso.
@@ -1489,10 +1605,11 @@
   </tr>
 </table>
 
+#### TC22 - Erro na senha anterior
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC22: Erro na senha anterior</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é não conseguir atualizar a senha do usuário devido a senha anterior inserida está incorreta.
@@ -1561,10 +1678,11 @@
   </tr>
 </table>
 
+#### TC23 - Erro na confirmação da nova senha
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC23: Erro na confirmação da nova senha.</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é não conseguir atualizar a senha do usuário devido a confirmação da nova senha não bater.
@@ -1633,10 +1751,11 @@
   </tr>
 </table>
 
+#### TC24 - Tentar atualizar a senha de outro usuario
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC24: Tentar atualizar a senha de outro usuario.</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é não conseguir atualizar a senha de outro usuário.
@@ -1698,10 +1817,11 @@
   </tr>
 </table>
 
+#### TC25 - URL de edição de senha invalida
+
+[Clique aqui para voltar ao índice](#Índice)
+
 <table>
-  <tr>
-    <td colspan="2"><b>TC25: URL de edição de senha invalida</b></td>
-  </tr>
   <tr>
     <td>Objetivo</td>
     <td>O objetivo desse teste é não conseguir acessar a página de edição de senha devido a url está invalida.
@@ -1760,5 +1880,2223 @@
   <tr>
     <td>Defeito</td>
     <td>N/A</td>
+  </tr>
+</table>
+
+### Login
+
+#### TC26 - Usuário logado
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td></td>
+  </tr>
+</table>
+
+#### TC27 - Usuário não logado
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td></td>
+  </tr>
+</table>
+
+## Turmas
+
+### Criar turma
+
+#### TC28 - Criar turma
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é criar uma turma com sucesso.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário dentro da URL de criar turma</li>
+        <li>Quantidade de turmas: 0</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título: Turma A</li>
+        <li>Senha: 123456</li>
+        <li>Limite de estudantes: 5</li>
+        <li>Sala fechada: False</li>
+        <li>Estudantes: Fulano de Tal</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 201 CREATED</li>
+        <li>Mensagem: Turma criada com sucesso!</li>
+        <li>Quantidade de turmas: 1</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC29 - Criação inválida de turma sem posse da disciplina
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é não criar uma turma utilizando como usuário um professor que não é dono da disciplina.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor não dono da disciplina</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário dentro da URL de criar turma</li>
+        <li>Quantidade de turmas: 0</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título: Turma A</li>
+        <li>Senha: 123456</li>
+        <li>Limite de estudantes: 5</li>
+        <li>Sala fechada: False</li>
+        <li>Estudantes: Fulano de Tal</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 403 FORBIDDEN</li>
+        <li>Mensagem: Você não tem autorização para criar essa turma.</li>
+        <li>Quantidade de turmas: 0</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC30 - Criação inválida de turma por estudante
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é não criar uma turma utilizando como usuário um estudante.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Estudante</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário dentro da URL de criar turma</li>
+        <li>Quantidade de turmas: 0</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título: Turma A</li>
+        <li>Senha: 123456</li>
+        <li>Limite de estudantes: 5</li>
+        <li>Sala fechada: False</li>
+        <li>Estudantes: Fulano de Tal</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 403 FORBIDDEN</li>
+        <li>Mensagem: Você não tem autorização para criar essa turma.</li>
+        <li>Quantidade de turmas: 0</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC31 - Criação inválida de turma por usuário não logado
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é não criar uma turma utilizando um usuário deslogado.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Usuário deslogado</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário dentro da URL de criar turma</li>
+        <li>Quantidade de turmas: 0</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título: Turma A</li>
+        <li>Senha: 123456</li>
+        <li>Limite de estudantes: 5</li>
+        <li>Sala fechada: False</li>
+        <li>Estudantes: Fulano de Tal</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 401 UNAUTHORIZED</li>
+        <li>Mensagem: Você não tem autorização para criar essa turma.</li>
+        <li>Quantidade de turmas: 0</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC32 - Criação inválida de turma com título inválido
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é não criar uma turma utilizando um título inválido.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário dentro da URL de criar turma</li>
+        <li>Quantidade de turmas: 0</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título: </li>
+        <li>Senha: 123456</li>
+        <li>Limite de estudantes: 5</li>
+        <li>Sala fechada: False</li>
+        <li>Estudantes: Fulano de Tal</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 400 BAD REQUEST</li>
+        <li>Mensagem: Campo título não pode estar em branco.</li>
+        <li>Quantidade de turmas: 0</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC33 - Criação inválida de turma com senha inválida
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é não criar uma turma utilizando uma senha inválida.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário dentro da URL de criar turma</li>
+        <li>Quantidade de turmas: 0</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título: Turma A</li>
+        <li>Senha: </li>
+        <li>Limite de estudantes: 5</li>
+        <li>Sala fechada: False</li>
+        <li>Estudantes: Fulano de Tal</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 400 BAD REQUEST</li>
+        <li>Mensagem: Campo senha não pode estar em branco.</li>
+        <li>Quantidade de turmas: 0</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC34 - Criar turma válida vazia
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é criar uma turma vazia com sucesso.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário dentro da URL de criar turma</li>
+        <li>Quantidade de turmas: 0</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título: Turma A</li>
+        <li>Senha: 123456</li>
+        <li>Limite de estudantes: 5</li>
+        <li>Sala fechada: False</li>
+        <li>Estudantes: </li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 201 CREATED</li>
+        <li>Mensagem: Turma criada com sucesso!</li>
+        <li>Quantidade de turmas: 1</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC35 - Criação inválida de turma com limite de alunos igual a zero
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é não criar uma turma utilizando um limite de alunos igual a zero.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário dentro da URL de criar turma</li>
+        <li>Quantidade de turmas: 0</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título: Turma A</li>
+        <li>Senha: 123456</li>
+        <li>Limite de estudantes: 0</li>
+        <li>Sala fechada: False</li>
+        <li>Estudantes: Fulano de Tal</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 400 BAD REQUEST</li>
+        <li>Mensagem: 0 não é maior que 0.</li>
+        <li>Quantidade de turmas: 0</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC36 - Criação inválida de turma com limite de alunos negativo
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é não criar uma turma utilizando um limite de alunos negativo.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário dentro da URL de criar turma</li>
+        <li>Quantidade de turmas: 0</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título: Turma A</li>
+        <li>Senha: 123456</li>
+        <li>Limite de estudantes: -5</li>
+        <li>Sala fechada: False</li>
+        <li>Estudantes: Fulano de Tal</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 400 BAD REQUEST</li>
+        <li>Mensagem: -5 não é maior que 0.</li>
+        <li>Quantidade de turmas: 0</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC37 - URL inválida para criar turma
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é não criar uma turma utilizando uma URL inválida.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário em URL inválida para criar turma</li>
+        <li>Quantidade de turmas: 0</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título: Turma A</li>
+        <li>Senha: 123456</li>
+        <li>Limite de estudantes: 5</li>
+        <li>Sala fechada: False</li>
+        <li>Estudantes: Fulano de Tal</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 400 BAD REQUEST</li>
+        <li>Mensagem: URL inválida</li>
+        <li>Quantidade de turmas: 0</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+### Deletar turma
+
+#### TC38 - Deletar turma
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é deletar uma turma do sistema com sucesso.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário dentro da URL que faz a deleção.</li>
+        <li>Quantidade de turmas: 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 204 NO CONTENT</li>
+        <li>Mensagem: Turma deletada com sucesso!</li>
+        <li>Quantidade de turmas: 1</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC39 - Deleção inválida de turma sem posse da disciplina
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é não deletar uma turma do sistema com usuário professor sem posse da disciplina.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário dentro da URL que faz a deleção.</li>
+        <li>Quantidade de turmas: 2</li>
+        <li>Professor sem posse da disciplina</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 403 FORBIDDEN</li>
+        <li>Mensagem: Você não tem autorização para realizar esse procedimento!</li>
+        <li>Quantidade de turmas: 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC40 - Deleção inválida de turma por estudante
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é não deletar uma turma do sistema com usuário estudante.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Estudante</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário dentro da URL que faz a deleção.</li>
+        <li>Quantidade de turmas: 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 403 FORBIDDEN</li>
+        <li>Mensagem: Você não tem autorização para realizar esse procedimento!</li>
+        <li>Quantidade de turmas: 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC41 - Deleção inválida de turma por usuário não logado
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é não deletar uma turma do sistema com usuário não logado.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Usuário não logado</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário dentro da URL que faz a deleção.</li>
+        <li>Quantidade de turmas: 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 401 UNAUTHORIZED</li>
+        <li>Mensagem: Você não tem autorização para realizar esse procedimento!</li>
+        <li>Quantidade de turmas: 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC42 - Turma não encontrada para deletar
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é não deletar uma turma do sistema com URL inválida.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário dentro de uma URL inválida</li>
+        <li>Quantidade de turmas: 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 404 NOT FOUND</li>
+        <li>Mensagem: Página não encontrada!</li>
+        <li>Quantidade de turmas: 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+### Visualizar turma
+
+#### TC43 - Listar turmas por usuário não logado
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é visualizar turmas cadastradas utilizando um usuário não logado.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Usuário não logado</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário dentro de uma URL de listar turmas.</li>
+        <li>Quantidade de turmas: 1</li>
+        <li>Turma A cadastrada no sistema</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 200 OK</li>
+        <li>Quantidade de turmas: 1</li>
+        <li>Informações referentes à turma A</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC44 - Listar turmas por estudante logado
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é visualizar turmas cadastradas utilizando um usuário estudante logado.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Estudante</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário dentro de uma URL de listar turmas.</li>
+        <li>Quantidade de turmas: 1</li>
+        <li>Turma A cadastrada no sistema</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 200 OK</li>
+        <li>Quantidade de turmas: 1</li>
+        <li>Informações referentes à turma A</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC45 - Listar turmas com URL inválida
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é não visualizar turmas cadastradas utilizando um usuário professor e uma URL inválida.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário dentro de uma URL inválida de listar turmas.</li>
+        <li>Quantidade de turmas: 1</li>
+        <li>Turma A cadastrada no sistema</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 404 NOT FOUND</li>
+        <li>Mensagem: Página não encontrada!</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC46 - Visualizar própria turma
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é visualizar a própria turma utilizando um usuário professor.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Quantidade de turmas: 1</li>
+        <li>Turma A cadastrada no sistema</li>
+        <li>Usuário dentro da URL da turma A</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 200 OK</li>
+        <li>Informações referentes à turma A</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC47 - Visualizar turma por usuário não logado
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é visualizar uma turma utilizando um usuário não logado.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Usuário não logado</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Quantidade de turmas: 1</li>
+        <li>Turma A cadastrada no sistema</li>
+        <li>Usuário dentro da URL da turma A</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 200 OK</li>
+        <li>Informações referentes à turma A</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC48 - Visualizar turma por estudante logado
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é visualizar uma turma utilizando um usuário estudante.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Estudante</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Quantidade de turmas: 1</li>
+        <li>Turma A cadastrada no sistema</li>
+        <li>Usuário dentro da URL da turma A</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 200 OK</li>
+        <li>Informações referentes à turma A</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC49 - Visualizar turma de outro professsor
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é visualizar uma turma utilizando um usuário professor sem posse da turma.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor sem posse da turma A</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Quantidade de turmas: 1</li>
+        <li>Turma A cadastrada no sistema</li>
+        <li>Usuário dentro da URL da turma A</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 200 OK</li>
+        <li>Informações referentes à turma A</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC50 - Visualizar turma com URL inválida
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é não visualizar uma turma utilizando uma URL inválida.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Quantidade de turmas: 1</li>
+        <li>Turma A cadastrada no sistema</li>
+        <li>Usuário dentro de uma URL inválida</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 404 NOT FOUND</li>
+        <li>Mensagem: Página não encontrada!</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+### Editar turma
+
+#### TC51 - Editar própria turma
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td></td>
+  </tr>
+</table>
+
+#### TC52 - Edição inválida de turma por usuário não logado
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td></td>
+  </tr>
+</table>
+
+#### TC53 - Edição inválida de turma por estudante
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td></td>
+  </tr>
+</table>
+
+#### TC54 - Edição inválida de turma sem posse da turma
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td></td>
+  </tr>
+</table>
+
+#### TC55 - Edição inválida de turma não encontrada
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td></td>
+  </tr>
+</table>
+
+#### TC56 - Edição inválida de turma com título inválido
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td></td>
+  </tr>
+</table>
+
+#### TC57 - Edição inválida de turma com limite de estudantes negativo
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td></td>
+  </tr>
+</table>
+
+#### TC58 - Edição inválida de turma com limite de estudantes igual a zero
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td></td>
+  </tr>
+</table>
+
+#### TC59 - Editar turma sem estudantes
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td></td>
   </tr>
 </table>
