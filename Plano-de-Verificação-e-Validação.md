@@ -50,6 +50,8 @@
 
 ### 2.2 Processo de verificação
 
+![Processo de Verificação](https://i.imgur.com/DZPPxCY.png)
+
 <p align = "justify">O processo de verificação definido pelo MPS.BR, conforme SOFTEX(2011), precisa ser definido, executado sob gerenciamento e com geração de resultados bem definidos, está implementado, e possuir geração de resultados bem definidos.
 <p align = "justify">O processo é detalhado pelo guia, segundo o SOFTEX(2011), em 6 tarefas gerais:
 
@@ -76,6 +78,8 @@
 
 
 ### 3.2 Processo de validação
+
+
 
 <p align = "justify">O processo de validação definido pelo MPS.BR, conforme SOFTEX(2011), precisa ser definido, executado sob gerenciamento e com geração de resultados bem definidos, está implementado, e possuir geração de resultados bem definidos.
 <p align = "justify">O processo é detalhado pelo guia, segundo o SOFTEX(2011), em 7 tarefas gerais, como resultados esperados:
