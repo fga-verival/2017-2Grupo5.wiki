@@ -42,7 +42,7 @@
   * [TC26 - Usuário logado](#tc26---usuário-logado)
   * [TC27 - Usuário não logado](#tc27---usuário-não-logado)
 
-### Turmas (DOING)
+### Turmas
 
 * Criar turma
   * [TC28 - Criar turma](#tc28---criar-turma)
@@ -70,7 +70,7 @@
   * [TC48 - Visualizar turma por estudante logado](#tc48---visualizar-turma-por-estudante-logado)
   * [TC49 - Visualizar turma de outro professsor](#tc49---visualizar-turma-de-outro-professsor)
   * [TC50 - Visualizar turma com URL inválida](#tc50---visualizar-turma-com-url-inválida)
-* Editar turma
+* Editar turma (TODO)
   * [TC51 - Editar própria turma](#tc51---editar-própria-turma)
   * [TC52 - Edição inválida de turma por usuário não logado](#tc52---edição-inválida-de-turma-por-usuário-não-logado)
   * [TC53 - Edição inválida de turma por estudante](#tc53---edição-inválida-de-turma-por-estudante)
