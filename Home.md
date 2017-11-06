@@ -23,7 +23,7 @@ Grupo 05 - VeV 2017/2
 
 ### 2.1 Tema
 
-Plano de gerenciamento de V&V
+Plano de gerenciamento de Verificação e Validação
 
 ### 2.2 Problema
 
