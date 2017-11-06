@@ -2,7 +2,7 @@
 
 ## Histórico de versões
 
-|Data|Versão|Descrição|Responsavel|
+|Data|Versão|Descrição|Responsável|
 |:--:|:----:|:--------|:----------|
 |10/10/2017|0.1.0|Iniciando documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 |13/10/2017|0.1.0|inserindo ambiente|[Victor Arnaud](https://github.com/VictorArnaud)|
