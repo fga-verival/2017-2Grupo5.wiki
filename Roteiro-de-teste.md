@@ -93,6 +93,10 @@
 * Criar disciplina
   * [TC60 - Criar disciplina](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc60---criar-disciplina)
   * [TC61 - Criação inválida de disciplina por estudante](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc61---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-por-estudante)
+  * [TC62 - Criação inválida de disciplina por usuário não logado]()
+  * [TC63 - Criação inválida de disciplina com título inválido]()
+  * [TC64 - Criação inválida de disciplina com descrição inválida]()
+  * [TC65 - Criação inválida de disciplina com curso inválido]()
 * Deletar disciplina
 * Visualizar disciplina
 * Editar disciplina
@@ -4414,7 +4418,7 @@
 
 #### TC60 - Criar disciplina
 
-[Clique aqui para voltar ao índice](Índice)
+[Clique aqui para voltar ao índice](#Índice)
 
 <table>
   <tr>
@@ -4424,7 +4428,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td>[US01] Eu como usuário professor desejo cadastrar uma disciplina no sistema TBL.</td>
+    <td></td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -4493,7 +4497,7 @@
 
 #### TC61 - Criação inválida de disciplina por estudante
 
-[Clique aqui para voltar ao índice](Índice)
+[Clique aqui para voltar ao índice](#Índice)
 
 <table>
   <tr>
@@ -4503,7 +4507,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td>[US01] Eu como usuário estudante desejo cadastrar uma disciplina no sistema TBL.</td>
+    <td></td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -4569,6 +4573,317 @@
     <td>N/A</td>
   </tr>
 </table>
+
+#### TC62 - Criação inválida de disciplina com usuário não logado
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é não criar uma disciplina utilizando um usuário não logado no sistema.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Usuário não logado</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário não logado dentro da url que faz o cadastro.</li>
+        <li>Quantidade de disciplinas: 0</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título: Disciplina 01</li>
+        <li>Descrição: Descrição 01</li>
+        <li>Curso: Curso 01</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 401 UNAUTHORIZED</li>
+        <li>Mensagem: Você não tem autorização para criar uma disciplina!</li>
+        <li>Quantidade de disciplinas: 0</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC63 - Criação inválida de disciplina com título inválido
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é não criar uma disciplina sem título.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Usuário professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário professor dentro da url que faz o cadastro.</li>
+        <li>Quantidade de disciplinas: 0</li>
+        <li>Quantidade de usuário: 2</li>
+        <li>Quantidade de professores: 1</li>
+        <li>Quantidade de alunos: 1</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título: Disciplina 01</li>
+        <li>Descrição: Descrição 01</li>
+        <li>Curso: Curso 01</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 400 BAD REQUEST</li>
+        <li>Mensagem: Esse campo é obrigatório!</li>
+        <li>Quantidade de disciplinas: 0</li>
+        <li>Quantidade de usuário: 2</li>
+        <li>Quantidade de professores: 1</li>
+        <li>Quantidade de alunos: 1</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC64 - Criação inválida de disciplina com descrição inválida
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é não criar uma disciplina sem descrição.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Usuário professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário professor dentro da url que faz o cadastro.</li>
+        <li>Quantidade de disciplinas: 0</li>
+        <li>Quantidade de usuário: 2</li>
+        <li>Quantidade de professores: 1</li>
+        <li>Quantidade de alunos: 1</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título: Disciplina 01</li>
+        <li>Descrição: Descrição 01</li>
+        <li>Curso: Curso 01</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 400 BAD REQUEST</li>
+        <li>Mensagem: Esse campo é obrigatório!</li>
+        <li>Quantidade de disciplinas: 0</li>
+        <li>Quantidade de usuário: 2</li>
+        <li>Quantidade de professores: 1</li>
+        <li>Quantidade de alunos: 1</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC65 - Criação inválida de disciplina com curso inválido
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é não criar uma disciplina sem curso.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Usuário professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário professor dentro da url que faz o cadastro.</li>
+        <li>Quantidade de disciplinas: 0</li>
+        <li>Quantidade de usuário: 2</li>
+        <li>Quantidade de professores: 1</li>
+        <li>Quantidade de alunos: 1</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título: Disciplina 01</li>
+        <li>Descrição: Descrição 01</li>
+        <li>Curso: Curso 01</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 400 BAD REQUEST</li>
+        <li>Mensagem: Esse campo é obrigatório!</li>
+        <li>Quantidade de disciplinas: 0</li>
+        <li>Quantidade de usuário: 2</li>
+        <li>Quantidade de professores: 1</li>
+        <li>Quantidade de alunos: 1</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
 
 ### Editar disciplina
 
