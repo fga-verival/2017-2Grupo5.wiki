@@ -86,8 +86,8 @@
 <p align = "justify">O processo é detalhado pelo guia, segundo o SOFTEX(2011), em 7 tarefas gerais, como resultados esperados:
 
 * VAL 1: Identificar os produtos de trabalho a serem validados.
-* VAL 2: Desenvolver e implementar uma estratégia de validação, com definição de um cronograma, revisores envolvidos, métodos para verificação e qualquer material a ser utilizado na validação.
-* VAL 3: Identificar critérios e procedimentos para verificação dos produtos de trabalho, além da definição do ambiente de verificação.
+* VAL 2: Desenvolver e implementar uma estratégia de validação, com definição de um cronograma, revisores envolvidos, métodos para validação e qualquer material a ser utilizado na validação.
+* VAL 3: Identificar critérios e procedimentos para validação dos produtos de trabalho, além da definição do ambiente de validação.
 * VAL 4: Executar atividades de validação para garantir que o produto esteja pronto para ser disponibilizado em ambiente de uso.
 * VAL 5: Identificar e registrar problemas.
 * VAL 6: Analisar os resultados obtidos e encaminhar aos envolvidos.
