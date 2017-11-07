@@ -92,12 +92,16 @@
 
 * Criar disciplina
   * [TC60 - Criar disciplina](#tc60---criar-disciplina)
-  * [TC61 - Criação inválida de disciplina por estudante](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc61---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-por-estudante)
-  * [TC62 - Criação inválida de disciplina por usuário não logado]()
-  * [TC63 - Criação inválida de disciplina com título inválido]()
-  * [TC64 - Criação inválida de disciplina com descrição inválida]()
-  * [TC65 - Criação inválida de disciplina com curso inválido]()
+  * [TC61 - Criação inválida de disciplina por estudante](#tc61---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-por-estudante)
+  * [TC62 - Criação inválida de disciplina por usuário não logado](#tc62---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-usu%C3%A1rio-n%C3%A3o-logado)
+  * [TC63 - Criação inválida de disciplina com título inválido](#tc63---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-t%C3%ADtulo-inv%C3%A1lido)
+  * [TC64 - Criação inválida de disciplina com descrição inválida](#tc64---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-descri%C3%A7%C3%A3o-inv%C3%A1lida)
+  * [TC65 - Criação inválida de disciplina com curso inválido](#tc65---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-curso-inv%C3%A1lido)
 * Deletar disciplina
+  *[TC66 - Deletar disciplina]()
+  *[TC67 - Deleção inválida de disciplina por outro professor]()
+  *[TC68 - Deleção inválida de disciplina por estudante]()
+  *[TC69 - Deleção inválida de disciplina inexistente]()
 * Visualizar disciplina
 * Editar disciplina
 
@@ -4884,6 +4888,273 @@
   </tr>
 </table>
 
+### Deletar disciplina
+
+#### TC66 - Deletar disciplina
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é deletar uma disciplina do sistema com sucesso.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário dono da disciplina dentro da URL que faz a deleção.</li>
+        <li>Quantidade de disciplinas: 1</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 204 NO CONTENT</li>
+        <li>Mensagem: Turma deletada com sucesso!</li>
+        <li>Quantidade de turmas: 0</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC67 - Deleção inválida de disciplina por outro professor
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é não deletar uma turma do sistema com usuário professor sem posse da disciplina.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário dentro da URL que faz a deleção.</li>
+        <li>Quantidade de turmas: 1</li>
+        <li>Professor sem posse da disciplina</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 403 FORBIDDEN</li>
+        <li>Mensagem: Você não tem autorização para realizar esse procedimento!</li>
+        <li>Quantidade de turmas: 1</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC 68 - Deleção inválida de disciplina por estudante
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é não deletar uma turma do sistema com usuário estudante.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Estudante</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário dentro da URL que faz a deleção.</li>
+        <li>Quantidade de turmas: 1</li>
+        <li>Usuário estudante</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 403 FORBIDDEN</li>
+        <li>Mensagem: Você não tem autorização para realizar esse procedimento!</li>
+        <li>Quantidade de turmas: 1</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+#### TC69 - Deleção inválida de disciplina inexistente
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é não deletar uma disciplina do sistema com URL inválida.</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário dentro de uma URL inválida</li>
+        <li>Quantidade de turmas: 1</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 404 NOT FOUND</li>
+        <li>Mensagem: Página não encontrada!</li>
+        <li>Quantidade de turmas: 1</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
 
 ### Editar disciplina
 
