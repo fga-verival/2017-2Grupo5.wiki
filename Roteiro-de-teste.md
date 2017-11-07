@@ -1892,11 +1892,11 @@
 <table>
   <tr>
     <td>Objetivo</td>
-    <td></td>
+    <td>O objetivo desse teste é identificar se o usuário está logado.</td>
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US01] Eu como usuário desejo me cadastrar no sistema TBL.</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -1916,27 +1916,28 @@
   </tr>
   <tr>
     <td>Atores participantes</td>
-    <td></td>
+    <td>Aluno</td>
   </tr>
   <tr>
     <td>Pré-Condições</td>
-    <td></td>
+    <td>Usuário dentro da url de login</td>
   </tr>
   <tr>
     <td>Entradas</td>
-    <td></td>
+    <td>email: fulano@gmail.com</td>
+    <td>senha: fulano1234</td>
   </tr>
   <tr>
     <td>Saídas</td>
-    <td></td>
+    <td>Código: 200 OK</td>
   </tr>
   <tr>
     <td>Status</td>
-    <td></td>
+    <td>OK</td>
   </tr>
   <tr>
     <td>Defeito</td>
-    <td></td>
+    <td>N/A</td>
   </tr>
 </table>
 
@@ -1947,11 +1948,11 @@
 <table>
   <tr>
     <td>Objetivo</td>
-    <td></td>
+    <td>O objetivo desse teste é identificar se o usuário não está logado.</td>
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US01] Eu como usuário desejo me cadastrar no sistema TBL.</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -1971,27 +1972,28 @@
   </tr>
   <tr>
     <td>Atores participantes</td>
-    <td></td>
+    <td>Aluno</td>
   </tr>
   <tr>
     <td>Pré-Condições</td>
-    <td></td>
+    <td>Usuário dentro da url de login</td>
   </tr>
   <tr>
     <td>Entradas</td>
-    <td></td>
+    <td>email: fulano@gmail.com</td>
+    <td>senha: fulano12345</td>
   </tr>
   <tr>
     <td>Saídas</td>
-    <td></td>
+    <td>Código: 401 UNAUTHORIZED</td>
   </tr>
   <tr>
     <td>Status</td>
-    <td></td>
+    <td>OK</td>
   </tr>
   <tr>
     <td>Defeito</td>
-    <td></td>
+    <td>N/A</td>
   </tr>
 </table>
 
