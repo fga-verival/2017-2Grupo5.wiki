@@ -91,6 +91,7 @@
 ### Disciplinas (TODO)
 
 * Criar disciplina
+  * [TC60 - Criar disciplina](tc#60---criar-disciplina)
 * Deletar disciplina
 * Visualizar disciplina
 * Editar disciplina
@@ -4407,7 +4408,87 @@
   </tr>
 </table>
 
+### Criar disciplina
 
+
+#### TC60 - Criar disciplina
+
+[Clique aqui para voltar ao índice](Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é cadastrar uma disciplina com sucesso.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td>[US01] Eu como usuário professor desejo cadastrar uma disciplina no sistema TBL.</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Integração</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Usuário professor dentro da url que faz o cadastro.</li>
+        <li>Quantidade de disciplinas: 0</li>
+        <li>Quantidade de usuário: 2</li>
+        <li>Quantidade de professores: 1</li>
+        <li>Quantidade de alunos: 1</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título: Disciplina 01</li>
+        <li>Descrição: Descrição 01</li>
+        <li>Curso: Curso 01</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 201 CREATE</li>
+        <li>Mensagem: Disciplina cadastrada com sucesso!</li>
+        <li>Quantidade de disciplinas: 1</li>
+        <li>Quantidade de usuários: 2</li>
+        <li>Quantidade de professores: 1</li>
+        <li>Quantidade de alunos: 1</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
 
 ### Editar disciplina
 
