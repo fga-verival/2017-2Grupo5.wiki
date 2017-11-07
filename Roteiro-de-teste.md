@@ -92,6 +92,7 @@
 
 * Criar disciplina
   * [TC60 - Criar disciplina](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc60---criar-disciplina)
+  * [TC61 - Criação inválida de disciplina por estudante](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc61---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-por-estudante)
 * Deletar disciplina
 * Visualizar disciplina
 * Editar disciplina
