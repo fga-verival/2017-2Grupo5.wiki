@@ -1,3 +1,4 @@
-# Processo de desenvolvimento real com VeV
+# Processo de desenvolvimento real com Verificação e Validação
 
-FOTO DA MODELAGEM DO PROCESSO.
+![Processo de desenvolvimento](https://i.imgur.com/KY4AAKE.png)
+
