@@ -4118,9 +4118,7 @@
 
 
 
-
-
-
+### Editar notícia
 
 #### TC01 - Editar notícia por admin
 
@@ -4411,7 +4409,7 @@
 
 
 
-
+### Editar disciplina
 
 
 #### TC01 - Editar própria disciplina
