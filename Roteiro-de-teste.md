@@ -98,10 +98,11 @@
   * [TC64 - Criação inválida de disciplina com descrição inválida](#tc64---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-descri%C3%A7%C3%A3o-inv%C3%A1lida)
   * [TC65 - Criação inválida de disciplina com curso inválido](#tc65---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-curso-inv%C3%A1lido)
 * Deletar disciplina
-  *[TC66 - Deletar disciplina]()
-  *[TC67 - Deleção inválida de disciplina por outro professor]()
-  *[TC68 - Deleção inválida de disciplina por estudante]()
-  *[TC69 - Deleção inválida de disciplina inexistente]()
+  *[TC66 - Deletar disciplina](#tc66---deletar-disciplina)
+  *[TC67 - Deleção inválida de disciplina por outro professor](#tc67---dele%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-por-outro-professor)
+  *[TC68 - Deleção inválida de disciplina por estudante](#tc-68---dele%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-por-estudante)
+  *[TC69 - Deleção inválida de disciplina inexistente](#tc69---dele%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-inexistente)
+
 * Visualizar disciplina
 * Editar disciplina
 
