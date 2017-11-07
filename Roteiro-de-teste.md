@@ -1924,8 +1924,12 @@
   </tr>
   <tr>
     <td>Entradas</td>
-    <td>email: fulano@gmail.com</td>
-    <td>senha: fulano1234</td>
+    <td>
+      <ul>
+        <li>email: fulano@gmail.com</li>
+        <li>senha: fulano1234</li>
+      </ul>
+    </td>
   </tr>
   <tr>
     <td>Saídas</td>
@@ -1980,8 +1984,12 @@
   </tr>
   <tr>
     <td>Entradas</td>
-    <td>email: fulano@gmail.com</td>
-    <td>senha: fulano12345</td>
+    <td>
+      <ul>
+        <li>email: fulano@gmail.com</li>
+        <li>senha: fulano12345</li>
+      </ul>
+    </td>
   </tr>
   <tr>
     <td>Saídas</td>
