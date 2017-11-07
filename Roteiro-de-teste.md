@@ -3623,7 +3623,7 @@
 <table>
   <tr>
     <td>Objetivo</td>
-    <td></td>
+    <td>O objetivo desse teste tentar editar a própria turma</td>
   </tr>
   <tr>
     <td>Requisitos</td>
@@ -3647,27 +3647,32 @@
   </tr>
   <tr>
     <td>Atores participantes</td>
-    <td></td>
+    <td>Professor</td>
   </tr>
   <tr>
     <td>Pré-Condições</td>
-    <td></td>
+    <td>
+      <ul>
+        <li>Usuário dentro da url de edição de turma</li>
+        <li>Título: Turma A</li>
+      </ul>
+    </td>
   </tr>
   <tr>
     <td>Entradas</td>
-    <td></td>
+    <td>Título: Turma B</td>
   </tr>
   <tr>
     <td>Saídas</td>
-    <td></td>
+    <td>Código: 200 OK</td>
   </tr>
   <tr>
     <td>Status</td>
-    <td></td>
+    <td>Ok</td>
   </tr>
   <tr>
     <td>Defeito</td>
-    <td></td>
+    <td>N/A</td>
   </tr>
 </table>
 
@@ -3678,7 +3683,7 @@
 <table>
   <tr>
     <td>Objetivo</td>
-    <td></td>
+    <td>O objetivo desse teste tentar editar uma turma com usuário não logado.</td>
   </tr>
   <tr>
     <td>Requisitos</td>
@@ -3702,27 +3707,27 @@
   </tr>
   <tr>
     <td>Atores participantes</td>
-    <td></td>
+    <td>Professor</td>
   </tr>
   <tr>
     <td>Pré-Condições</td>
-    <td></td>
+    <td>Usuário não logado</td>
   </tr>
   <tr>
     <td>Entradas</td>
-    <td></td>
+    <td>Usuário entra da url de edição de turma.</td>
   </tr>
   <tr>
     <td>Saídas</td>
-    <td></td>
+    <td>Código: 401 UNAUTHORIZED</td>
   </tr>
   <tr>
     <td>Status</td>
-    <td></td>
+    <td>OK</td>
   </tr>
   <tr>
     <td>Defeito</td>
-    <td></td>
+    <td>N/A</td>
   </tr>
 </table>
 
@@ -3733,7 +3738,7 @@
 <table>
   <tr>
     <td>Objetivo</td>
-    <td></td>
+    <td>O objetivo desse teste tentar editar uma turma por um estudante</td>
   </tr>
   <tr>
     <td>Requisitos</td>
@@ -3757,27 +3762,27 @@
   </tr>
   <tr>
     <td>Atores participantes</td>
-    <td></td>
+    <td>Professor</td>
   </tr>
   <tr>
     <td>Pré-Condições</td>
-    <td></td>
+    <td>Usuário logado como aluno</td>
   </tr>
   <tr>
     <td>Entradas</td>
-    <td></td>
+    <td>Usuário tenta editar uma turma</td>
   </tr>
   <tr>
     <td>Saídas</td>
-    <td></td>
+    <td>Código: 403 FORBIDDEN</td>
   </tr>
   <tr>
     <td>Status</td>
-    <td></td>
+    <td>OK</td>
   </tr>
   <tr>
     <td>Defeito</td>
-    <td></td>
+    <td>N/A</td>
   </tr>
 </table>
 
@@ -3788,7 +3793,7 @@
 <table>
   <tr>
     <td>Objetivo</td>
-    <td></td>
+    <td>O objetivo desse teste tentar editar uma turma de outro professor</td>
   </tr>
   <tr>
     <td>Requisitos</td>
@@ -3812,27 +3817,27 @@
   </tr>
   <tr>
     <td>Atores participantes</td>
-    <td></td>
+    <td>Professor</td>
   </tr>
   <tr>
     <td>Pré-Condições</td>
-    <td></td>
+    <td>Usuário logado como professor</td>
   </tr>
   <tr>
     <td>Entradas</td>
-    <td></td>
+    <td>Usuário tenta editar turma que não é de sua posse</td>
   </tr>
   <tr>
     <td>Saídas</td>
-    <td></td>
+    <td>Código: 403 FORBIDDEN</td>
   </tr>
   <tr>
     <td>Status</td>
-    <td></td>
+    <td>OK</td>
   </tr>
   <tr>
     <td>Defeito</td>
-    <td></td>
+    <td>N/A</td>
   </tr>
 </table>
 
@@ -3843,7 +3848,7 @@
 <table>
   <tr>
     <td>Objetivo</td>
-    <td></td>
+    <td>O objetivo desse teste tentar editar uma turma não encontrada</td>
   </tr>
   <tr>
     <td>Requisitos</td>
@@ -3867,27 +3872,27 @@
   </tr>
   <tr>
     <td>Atores participantes</td>
-    <td></td>
+    <td>Professor</td>
   </tr>
   <tr>
     <td>Pré-Condições</td>
-    <td></td>
+    <td>Usuário logado</td>
   </tr>
   <tr>
     <td>Entradas</td>
-    <td></td>
+    <td>Usuário tenta editar uma turma não encontrada</td>
   </tr>
   <tr>
     <td>Saídas</td>
-    <td></td>
+    <td>Código: 404 NOT FOUND</td>
   </tr>
   <tr>
     <td>Status</td>
-    <td></td>
+    <td>OK</td>
   </tr>
   <tr>
     <td>Defeito</td>
-    <td></td>
+    <td>N/A</td>
   </tr>
 </table>
 
@@ -3898,7 +3903,7 @@
 <table>
   <tr>
     <td>Objetivo</td>
-    <td></td>
+    <td>O objetivo desse teste tentar editar uma turma com título inválido</td>
   </tr>
   <tr>
     <td>Requisitos</td>
@@ -3922,27 +3927,27 @@
   </tr>
   <tr>
     <td>Atores participantes</td>
-    <td></td>
+    <td>Professor</td>
   </tr>
   <tr>
     <td>Pré-Condições</td>
-    <td></td>
+    <td>Usuário dentro da url de edição de turma.</td>
   </tr>
   <tr>
     <td>Entradas</td>
-    <td></td>
+    <td>Título: [vazio]</td>
   </tr>
   <tr>
     <td>Saídas</td>
-    <td></td>
+    <td>Código: 400 BAD REQUEST</td>
   </tr>
   <tr>
     <td>Status</td>
-    <td></td>
+    <td>OK</td>
   </tr>
   <tr>
     <td>Defeito</td>
-    <td></td>
+    <td>N/A</td>
   </tr>
 </table>
 
@@ -3953,7 +3958,7 @@
 <table>
   <tr>
     <td>Objetivo</td>
-    <td></td>
+    <td>O objetivo desse teste tentar editar uma turma com título inválido</td>
   </tr>
   <tr>
     <td>Requisitos</td>
@@ -3977,27 +3982,27 @@
   </tr>
   <tr>
     <td>Atores participantes</td>
-    <td></td>
+    <td>Professor</td>
   </tr>
   <tr>
     <td>Pré-Condições</td>
-    <td></td>
+    <td>Usuário dentro da url de edição de turma.</td>
   </tr>
   <tr>
     <td>Entradas</td>
-    <td></td>
+    <td>Usuário insere valor negativo para limite de estudantes</td>
   </tr>
   <tr>
     <td>Saídas</td>
-    <td></td>
+    <td>Código: 400 BAD REQUEST</td>
   </tr>
   <tr>
     <td>Status</td>
-    <td></td>
+    <td>OK</td>
   </tr>
   <tr>
     <td>Defeito</td>
-    <td></td>
+    <td>N/A</td>
   </tr>
 </table>
 
@@ -4008,7 +4013,7 @@
 <table>
   <tr>
     <td>Objetivo</td>
-    <td></td>
+    <td>O objetivo desse teste tentar editar uma turma com limite de estudantes igual a zero</td>
   </tr>
   <tr>
     <td>Requisitos</td>
@@ -4032,27 +4037,27 @@
   </tr>
   <tr>
     <td>Atores participantes</td>
-    <td></td>
+    <td>Professor</td>
   </tr>
   <tr>
     <td>Pré-Condições</td>
-    <td></td>
+    <td>Usuário dentro da url de edição de turma.</td>
   </tr>
   <tr>
     <td>Entradas</td>
-    <td></td>
+    <td>Usuário insere valor negativo para limite de estudantes</td>
   </tr>
   <tr>
     <td>Saídas</td>
-    <td></td>
+    <td>Código: 400 BAD REQUEST</td>
   </tr>
   <tr>
     <td>Status</td>
-    <td></td>
+    <td>OK</td>
   </tr>
   <tr>
     <td>Defeito</td>
-    <td></td>
+    <td>N/A</td>
   </tr>
 </table>
 
@@ -4063,7 +4068,7 @@
 <table>
   <tr>
     <td>Objetivo</td>
-    <td></td>
+    <td>O objetivo desse teste tentar editar uma turma sem estudantes</td>
   </tr>
   <tr>
     <td>Requisitos</td>
@@ -4087,26 +4092,26 @@
   </tr>
   <tr>
     <td>Atores participantes</td>
-    <td></td>
+    <td>Professor</td>
   </tr>
   <tr>
     <td>Pré-Condições</td>
-    <td></td>
+    <td>Usuário dentro da url de edição de turma.</td>
   </tr>
   <tr>
     <td>Entradas</td>
-    <td></td>
+    <td>Usuário edita uma turma sem alunos</td>
   </tr>
   <tr>
     <td>Saídas</td>
-    <td></td>
+    <td>Código: 200 OK</td>
   </tr>
   <tr>
     <td>Status</td>
-    <td></td>
+    <td>OK</td>
   </tr>
   <tr>
     <td>Defeito</td>
-    <td></td>
+    <td>N/A</td>
   </tr>
 </table>
