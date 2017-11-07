@@ -79,9 +79,9 @@
 
 ### 3.2 Processo de validação
 
-![Processo de Validação](https://i.imgur.com/iedyM4d.png)
+![Processo de Validação](https://i.imgur.com/ZL1YiAr.png)
 
-[Imagem ampliada](https://camo.githubusercontent.com/ea5f6163985da02a6788ad73263133affc4e53cc/68747470733a2f2f692e696d6775722e636f6d2f696564794d34642e706e67)
+[Imagem ampliada](https://camo.githubusercontent.com/526be039966e112826a674da68e3603fd9724ecc/68747470733a2f2f692e696d6775722e636f6d2f5a4c31596941722e706e67)
 <p align = "justify">O processo de validação definido pelo MPS.BR, conforme SOFTEX(2011), precisa ser definido, executado sob gerenciamento e com geração de resultados bem definidos, está implementado, e possuir geração de resultados bem definidos.
 <p align = "justify">O processo é detalhado pelo guia, segundo o SOFTEX(2011), em 7 tarefas gerais, como resultados esperados:
 
