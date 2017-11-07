@@ -4115,3 +4115,648 @@
     <td>N/A</td>
   </tr>
 </table>
+
+
+
+
+
+
+
+#### TC01 - Editar notícia por admin
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é editar uma notícia</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Admin</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>Usuário dentro da url de editar notícia</td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>Título: News 1</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>Código: 200 OK</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+
+
+#### TC02 - Editar notícia por não admin
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é editar uma notícia por um não admin</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Não Admin</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>Usuário dentro da url de editar notícia</td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>Título: News 1</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>Código: 403 UNFORBIDDEN</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+
+
+
+#### TC03 - Editar notícia com título vazio
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é editar uma notícia com título vazio</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Admin</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>Usuário dentro da url de editar notícia</td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>Título: [vazio]</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>Código: 400 BAD REQUEST</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+
+
+
+#### TC04 - Editar notícia com descrição vazia
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é editar uma notícia com descrição vazia</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Admin</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>Usuário dentro da url de editar notícia</td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>Descrição: [vazio]</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>Código: 400 BAD REQUEST</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+
+
+
+
+#### TC05 - Encontrar notícia que não existe
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é encontrar uma notícia que não existe</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Admin</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>Usuário dentro da url de editar notícia</td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>Título: News 2</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>Código: 404 NOT FOUND</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+
+
+
+
+
+#### TC01 - Editar própria disciplina
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é editar uma disciplina própria</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>Usuário dentro da url de editar disciplina</td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>Título: Discipline 2</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>Código: 200 OK</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+
+
+
+
+#### TC02 - Editar disciplina não logado
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é editar uma disciplina não logado</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>Usuário dentro da url de editar disciplina não logado</td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>Título: Discipline 2</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>Código: 401 UNAUTHORIZED</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+
+
+
+#### TC03 - Editar disciplina por aluno
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é editar uma disciplina por aluno</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Aluno</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>Usuário dentro da url de editar disciplina</td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>Título: Discipline 2</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>Código: 403 UNFORBIDDEN</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+
+
+
+
+#### TC04 - Editar disciplina com descrição vazia
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é editar uma disciplina com descrição vazia</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>Usuário dentro da url de editar disciplina</td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>Título: Discipline 2</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>Código: 403 UNFORBIDDEN</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+
+
+
+#### TC05 - Editar disciplina com título vazio
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é editar uma disciplina com título vazio</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>Usuário dentro da url de editar disciplina</td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>Título: [Vazio]</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>Código: 400 BAD REQUEST</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+
+
+
+#### TC06 - Encontrar disciplina que não existe
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td>O objetivo desse teste é encontrar uma disciplina que não existe</td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Unitário</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Professor</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>Usuário dentro da url de editar disciplina</td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>Título: discipline 2</td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>Código: 404 NOT FOUND</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
