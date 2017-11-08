@@ -4430,6 +4430,16 @@
   </tr>
 </table>
 
+<!--##########################################################################################################################################
+##############################################################################################################################################
+
+Disciplina
+
+##############################################################################################################################################
+##############################################################################################################################################
+-->
+## Disciplina
+
 ### Criar disciplina
 
 
@@ -5508,6 +5518,316 @@
   <tr>
     <td>Saídas</td>
     <td>Código: 404 NOT FOUND</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+
+<!--##########################################################################################################################################
+##############################################################################################################################################
+
+Core
+
+##############################################################################################################################################
+##############################################################################################################################################
+-->
+
+## Core
+
+### Criar notícia
+
+<!--##########################################################################################################################################################
+TCXX - Criação válida de notícia por administrador
+##########################################################################################################################################################-->
+
+#### TCXX - Criação válida de notícia por administrador
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td> O objetivo desse teste é criar uma notícia com sucesso.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Integração</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Administrador</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Administrador logado no sistema.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título da notícia: Alunos criam testes em Verival</li>
+        <li>Descrição: Os alunos do grupo 5 da disciplina de Verificação e Validação criaram testes para sua aplicação</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 201 CREATED</li>
+        <li>Mensagem: Notícia criada com sucesso!</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+<!--##########################################################################################################################################################
+TCXX - Criação inválida de notícia sem título
+##########################################################################################################################################################-->
+
+#### TCXX - Criação inválida de notícia sem título
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td> O objetivo desse teste é obter uma falha ao tentar criar uma notícia sem título.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Integração</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Administrador</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Administrador logado no sistema.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título da notícia: null</li>
+        <li>Descrição: Alunos são reprovados em Verival por não cumprir as exigências das disciplinas</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 400 BAD REQUEST</li>
+        <li>Mensagem: Notícia não pode ser criada por não possuir um título</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+<!--##########################################################################################################################################################
+Criação inválida de notícia sem descrição
+##########################################################################################################################################################-->
+
+#### TCXX - Criação inválida de notícia sem descrição
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td> O objetivo desse teste é obter uma falha ao tentar criar uma notícia sem descrição.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Integração</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Administrador</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Administrador logado no sistema.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título da notícia: Incêndio na FGA</li>
+        <li>Descrição: null</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 400 BAD REQUEST</li>
+        <li>Mensagem: Notícia não pode ser criada por não possuir uma descrição</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+<!--##########################################################################################################################################################
+Criação de notícia por usuário que não seja administrador
+##########################################################################################################################################################-->
+
+#### TCXX - Criação de notícia por usuário que não seja administrador
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td> O objetivo desse teste é obter uma falha ao tentar criar uma notícia sem descrição.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Integração</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>usuário, administrador, professor, aluno</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td> N/A </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título da notícia: Incêndio na FGA</li>
+        <li>Descrição: O incêndio criminoso iniciou essa manhã e os alunos ainda estão tentando apagá-lo</li>
+        <li>Usuário Jeferson Migué como aluno</li>
+        <li>Usuário Software da Depressão como professor</li>
+        <li>Usuário Victor Arnaud como administrador</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 400 BAD REQUEST</li>
+        <li>Código: 400 BAD REQUEST</li>
+        <li>Código: 201 CREATED</li>
+      </ul>
+    </td>
   </tr>
   <tr>
     <td>Status</td>
