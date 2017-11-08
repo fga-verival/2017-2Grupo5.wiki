@@ -6055,3 +6055,209 @@ TCXX - Deleção de notícia não encontrada
     <td>N/A</td>
   </tr>
 </table>
+
+### Visualizar notícia
+
+<!--##########################################################################################################################################################
+TCXX - Visualização de notícias disponíveis
+##########################################################################################################################################################-->
+
+#### TCXX - Visualização de notícias disponíveis
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td> O objetivo desse teste é visualizar com sucesso uma notícia disponível.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Integração</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>usuário</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Notícia válida</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 200 OK</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+<!--##########################################################################################################################################################
+TCXX - Visualização dos detalhes de uma notícia disponível
+##########################################################################################################################################################-->
+
+#### TCXX - Visualização dos detalhes de uma notícia disponível
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td> O objetivo desse teste é visualizar com sucesso detalhes de uma notícia disponível.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Integração</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>usuário</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Notícia válida</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 200 OK</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+<!--##########################################################################################################################################################
+TCXX - Visualização dos detalhes de uma notícia indisponível
+##########################################################################################################################################################-->
+
+#### TCXX - Visualização dos detalhes de uma notícia indisponível
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td> O objetivo desse teste é falhar ao tentar visualizar detalhes de uma notícia indisponível.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Integração</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>usuário</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Notícia: null</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 404 NOT FOUND</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
