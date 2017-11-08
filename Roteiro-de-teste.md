@@ -1,5 +1,6 @@
 # Índice
 
+
 ## Teste de instalação
 
 * [TC01 - Teste de instalação automatizada](#tc01---teste-de-instalação-automatizada)
@@ -81,11 +82,21 @@
   * [TC58 - Edição inválida de turma com limite de estudantes igual a zero](#tc58---edição-inválida-de-turma-com-limite-de-estudantes-igual-a-zero)
   * [TC59 - Editar turma sem estudantes](#tc59---editar-turma-sem-estudantes)
 
-### Core (TODO)
+### Core
 
 * Criar notícia
+  * [TCXX - Criação válida de notícia por administrador]()
+  * [TCXX - Criação inválida de notícia sem título]()
+  * [TCXX - Criação inválida de notícia sem descrição]()
+  * [TCXX - Criação de notícia por usuário que não seja administrador]()
 * Deletar notícia
+  * [TCXX - Deleção válida de notícia]()
+  * [TCXX - Deleção inválida de notícia]()
+  * [TCXX - Deleção de notícia não encontrada]()
 * Visualizar notícia
+  * [TCXX - Visualização de notícias disponíveis]()
+  * [TCXX - Visualização dos detalhes de uma notícia disponível]()
+  * [TCXX - Visualização dos detalhes de uma notícia indisponível]()
 * Editar notícia
 
 ### Disciplinas (TODO)
