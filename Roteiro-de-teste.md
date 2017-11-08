@@ -1,6 +1,5 @@
 # Índice
 
-
 ## Teste de instalação
 
 * [TC01 - Teste de instalação automatizada](#tc01---teste-de-instalação-automatizada)
@@ -39,7 +38,7 @@
   * [TC23 - Erro na confirmação da nova senha](#tc23---erro-na-confirmação-da-nova-senha)
   * [TC24 - Tentar atualizar a senha de outro usuario](#tc24---tentar-atualizar-a-senha-de-outro-usuario)
   * [TC25 - URL de edição de senha invalida](#tc25---url-de-edição-de-senha-invalida)
-* Login (TODO)
+* Login
   * [TC26 - Usuário logado](#tc26---usuário-logado)
   * [TC27 - Usuário não logado](#tc27---usuário-não-logado)
 
@@ -71,7 +70,7 @@
   * [TC48 - Visualizar turma por estudante logado](#tc48---visualizar-turma-por-estudante-logado)
   * [TC49 - Visualizar turma de outro professsor](#tc49---visualizar-turma-de-outro-professsor)
   * [TC50 - Visualizar turma com URL inválida](#tc50---visualizar-turma-com-url-inválida)
-* Editar turma (TODO)
+* Editar turma
   * [TC51 - Editar própria turma](#tc51---editar-própria-turma)
   * [TC52 - Edição inválida de turma por usuário não logado](#tc52---edição-inválida-de-turma-por-usuário-não-logado)
   * [TC53 - Edição inválida de turma por estudante](#tc53---edição-inválida-de-turma-por-estudante)
@@ -104,7 +103,7 @@
   * [TC73 - Editar notícia com descrição vazia]()
   * [TC74 - Encontrar notícia que não existe]()
 
-### Disciplinas (TODO)
+### Disciplinas
 
 * Criar disciplina
   * [TC75 - Criar disciplina](#tc60---criar-disciplina)
@@ -134,7 +133,6 @@
   * [TC92 - Test to not found the specific discipline.]()
 -->
   
-
 * Editar disciplina
   * [TC93 - Editar própria disciplina]()
   * [TC94 - Editar disciplina não logado]()
@@ -4477,9 +4475,10 @@ Criação de notícia por usuário que não seja administrador
 
 <!--##########################################################################################################################################################
 TC64 - Deleção válida de notícia
+TC
 ##########################################################################################################################################################-->
 
-#### TCXX - Deleção válida de notícia
+#### TC64 - Deleção válida de notícia
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -4830,6 +4829,7 @@ TCXX - Visualização dos detalhes de uma notícia disponível
 
 <!--##########################################################################################################################################################
 TCXX - Visualização dos detalhes de uma notícia indisponível
+TC
 ##########################################################################################################################################################-->
 
 #### TC69 - Visualização dos detalhes de uma notícia indisponível
@@ -5186,7 +5186,7 @@ TCXX - Visualização dos detalhes de uma notícia indisponível
 ##############################################################################################################################################
 
 Disciplina
-
+TC
 ##############################################################################################################################################
 ##############################################################################################################################################
 -->
@@ -5798,7 +5798,7 @@ Disciplina
   </tr>
 </table>
 
-#### TC 83 - Deleção inválida de disciplina por estudante
+#### TC83 - Deleção inválida de disciplina por estudante
 
 [Clique aqui para voltar ao índice](#Índice)
 
