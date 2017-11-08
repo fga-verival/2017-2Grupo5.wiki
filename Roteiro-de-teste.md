@@ -121,6 +121,9 @@
   * [TC84 - Deleção inválida de disciplina inexistente](#tc69---dele%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-inexistente)
 
 * Visualizar disciplina (TODO)
+  * [TC85 - TC92]()
+
+<!--
   * [TC85 - Test found the discipline list not logged.]()
   * [TC86 - Test found the discipline list logged.]()
   * [TC87 - Test found the discipline list by student.]()
@@ -129,6 +132,7 @@
   * [TC90 - Test student found the discipline.]()
   * [TC91 - Test found the specific discipline.]()
   * [TC92 - Test to not found the specific discipline.]()
+-->
   
 
 * Editar disciplina
