@@ -84,40 +84,40 @@
 ### Core
 
 * Criar notícia
-  * [TC60 - Criação válida de notícia por administrador]()
-  * [TC61 - Criação inválida de notícia sem título]()
-  * [TC62 - Criação inválida de notícia sem descrição]()
-  * [TC63 - Criação de notícia por usuário que não seja administrador]()
+  * [TC60 - Criação válida de notícia por administrador](#tc60---cria%C3%A7%C3%A3o-v%C3%A1lida-de-not%C3%ADcia-por-administrador)
+  * [TC61 - Criação inválida de notícia sem título](#tc61---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-not%C3%ADcia-sem-t%C3%ADtulo)
+  * [TC62 - Criação inválida de notícia sem descrição](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc62---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-not%C3%ADcia-sem-descri%C3%A7%C3%A3o)
+  * [TC63 - Criação de notícia por usuário que não seja administrador](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc63---cria%C3%A7%C3%A3o-de-not%C3%ADcia-por-usu%C3%A1rio-que-n%C3%A3o-seja-administrador)
 * Deletar notícia
-  * [TC64 - Deleção válida de notícia]()
-  * [TC65 - Deleção inválida de notícia]()
-  * [TC66 - Deleção de notícia não encontrada]()
+  * [TC64 - Deleção válida de notícia](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc64---dele%C3%A7%C3%A3o-v%C3%A1lida-de-not%C3%ADcia)
+  * [TC65 - Deleção inválida de notícia](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc65---dele%C3%A7%C3%A3o-inv%C3%A1lida-de-not%C3%ADcia)
+  * [TC66 - Deleção de notícia não encontrada](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc66---dele%C3%A7%C3%A3o-de-not%C3%ADcia-n%C3%A3o-encontrada)
 * Visualizar notícia
-  * [TC67 - Visualização de notícias disponíveis]()
-  * [TC68 - Visualização dos detalhes de uma notícia disponível]()
-  * [TC69 - Visualização dos detalhes de uma notícia indisponível]()
+  * [TC67 - Visualização de notícias disponíveis](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc67---visualiza%C3%A7%C3%A3o-de-not%C3%ADcias-dispon%C3%ADveis)
+  * [TC68 - Visualização dos detalhes de uma notícia disponível](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc68---visualiza%C3%A7%C3%A3o-dos-detalhes-de-uma-not%C3%ADcia-dispon%C3%ADvel)
+  * [TC69 - Visualização dos detalhes de uma notícia indisponível](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc69---visualiza%C3%A7%C3%A3o-dos-detalhes-de-uma-not%C3%ADcia-indispon%C3%ADvel)
 * Editar notícia
-  * [TC70 - Editar notícia por admin]()
-  * [TC71 - Editar notícia por não admin]()
-  * [TC72 - Editar notícia com título vazio]()
-  * [TC73 - Editar notícia com descrição vazia]()
-  * [TC74 - Encontrar notícia que não existe]()
+  * [TC70 - Editar notícia por admin](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc70---editar-not%C3%ADcia-por-admin)
+  * [TC71 - Editar notícia por não admin](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc71---editar-not%C3%ADcia-por-n%C3%A3o-admin)
+  * [TC72 - Editar notícia com título vazio](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc72---editar-not%C3%ADcia-com-t%C3%ADtulo-vazio)
+  * [TC73 - Editar notícia com descrição vazia](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc73---editar-not%C3%ADcia-com-descri%C3%A7%C3%A3o-vazia)
+  * [TC74 - Encontrar notícia que não existe](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc74---encontrar-not%C3%ADcia-que-n%C3%A3o-existe)
 
 ### Disciplinas
 
 * Criar disciplina
-  * [TC75 - Criar disciplina](#tc60---criar-disciplina)
-  * [TC76 - Criação inválida de disciplina por estudante](#tc61---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-por-estudante)
-  * [TC77 - Criação inválida de disciplina por usuário não logado](#tc62---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-usu%C3%A1rio-n%C3%A3o-logado)
-  * [TC78 - Criação inválida de disciplina com título inválido](#tc63---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-t%C3%ADtulo-inv%C3%A1lido)
-  * [TC79 - Criação inválida de disciplina com descrição inválida](#tc64---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-descri%C3%A7%C3%A3o-inv%C3%A1lida)
-  * [TC80 - Criação inválida de disciplina com curso inválido](#tc65---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-curso-inv%C3%A1lido)
+  * [TC75 - Criar disciplina](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc75---criar-disciplina)
+  * [TC76 - Criação inválida de disciplina por estudante](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc76---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-por-estudante)
+  * [TC77 - Criação inválida de disciplina por usuário não logado](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc77---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-usu%C3%A1rio-n%C3%A3o-logado)
+  * [TC78 - Criação inválida de disciplina com título inválido](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc78---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-t%C3%ADtulo-inv%C3%A1lido)
+  * [TC79 - Criação inválida de disciplina com descrição inválida](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc79---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-descri%C3%A7%C3%A3o-inv%C3%A1lida)
+  * [TC80 - Criação inválida de disciplina com curso inválido](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc80---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-curso-inv%C3%A1lido)
 
 * Deletar disciplina
-  * [TC81 - Deletar disciplina](#tc66---deletar-disciplina)
-  * [TC82 - Deleção inválida de disciplina por outro professor](#tc67---dele%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-por-outro-professor)
-  * [TC83 - Deleção inválida de disciplina por estudante](#tc-68---dele%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-por-estudante)
-  * [TC84 - Deleção inválida de disciplina inexistente](#tc69---dele%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-inexistente)
+  * [TC81 - Deletar disciplina](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc81---deletar-disciplina)
+  * [TC82 - Deleção inválida de disciplina por outro professor](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc82---dele%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-por-outro-professor)
+  * [TC83 - Deleção inválida de disciplina por estudante](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc83---dele%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-por-estudante)
+  * [TC84 - Deleção inválida de disciplina inexistente](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc84---dele%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-inexistente)
 
 * Visualizar disciplina (TODO)
   * [TC85 - TC92]()
@@ -134,12 +134,12 @@
 -->
   
 * Editar disciplina
-  * [TC93 - Editar própria disciplina]()
-  * [TC94 - Editar disciplina não logado]()
-  * [TC95 - Editar disciplina por aluno]()
-  * [TC96 - Editar disciplina com descrição vazia]()
-  * [TC97 - Editar disciplina com título vazio]()
-  * [TC98 - Encontrar disciplina que não existe]()
+  * [TC93 - Editar própria disciplina](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc93---editar-pr%C3%B3pria-disciplina)
+  * [TC94 - Editar disciplina não logado](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc94---editar-disciplina-n%C3%A3o-logado)
+  * [TC95 - Editar disciplina por aluno](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc95---editar-disciplina-por-aluno)
+  * [TC96 - Editar disciplina com descrição vazia](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc96---editar-disciplina-com-descri%C3%A7%C3%A3o-vazia)
+  * [TC97 - Editar disciplina com título vazio](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc97---editar-disciplina-com-t%C3%ADtulo-vazio)
+  * [TC98 - Encontrar disciplina que não existe](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc98---encontrar-disciplina-que-n%C3%A3o-existe)
 
 # Casos de teste
 
