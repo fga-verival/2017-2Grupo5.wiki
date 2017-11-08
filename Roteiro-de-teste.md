@@ -85,38 +85,59 @@
 ### Core
 
 * Criar notícia
-  * [TCXX - Criação válida de notícia por administrador]()
-  * [TCXX - Criação inválida de notícia sem título]()
-  * [TCXX - Criação inválida de notícia sem descrição]()
-  * [TCXX - Criação de notícia por usuário que não seja administrador]()
+  * [TC60 - Criação válida de notícia por administrador]()
+  * [TC61 - Criação inválida de notícia sem título]()
+  * [TC62 - Criação inválida de notícia sem descrição]()
+  * [TC63 - Criação de notícia por usuário que não seja administrador]()
 * Deletar notícia
-  * [TCXX - Deleção válida de notícia]()
-  * [TCXX - Deleção inválida de notícia]()
-  * [TCXX - Deleção de notícia não encontrada]()
+  * [TC64 - Deleção válida de notícia]()
+  * [TC65 - Deleção inválida de notícia]()
+  * [TC66 - Deleção de notícia não encontrada]()
 * Visualizar notícia
-  * [TCXX - Visualização de notícias disponíveis]()
-  * [TCXX - Visualização dos detalhes de uma notícia disponível]()
-  * [TCXX - Visualização dos detalhes de uma notícia indisponível]()
+  * [TC67 - Visualização de notícias disponíveis]()
+  * [TC68 - Visualização dos detalhes de uma notícia disponível]()
+  * [TC69 - Visualização dos detalhes de uma notícia indisponível]()
 * Editar notícia
+  * [TC70 - Editar notícia por admin]()
+  * [TC71 - Editar notícia por não admin]()
+  * [TC72 - Editar notícia com título vazio]()
+  * [TC73 - Editar notícia com descrição vazia]()
+  * [TC74 - Encontrar notícia que não existe]()
 
 ### Disciplinas (TODO)
 
 * Criar disciplina
-  * [TC60 - Criar disciplina](#tc60---criar-disciplina)
-  * [TC61 - Criação inválida de disciplina por estudante](#tc61---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-por-estudante)
-  * [TC62 - Criação inválida de disciplina por usuário não logado](#tc62---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-usu%C3%A1rio-n%C3%A3o-logado)
-  * [TC63 - Criação inválida de disciplina com título inválido](#tc63---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-t%C3%ADtulo-inv%C3%A1lido)
-  * [TC64 - Criação inválida de disciplina com descrição inválida](#tc64---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-descri%C3%A7%C3%A3o-inv%C3%A1lida)
-  * [TC65 - Criação inválida de disciplina com curso inválido](#tc65---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-curso-inv%C3%A1lido)
+  * [TC75 - Criar disciplina](#tc60---criar-disciplina)
+  * [TC76 - Criação inválida de disciplina por estudante](#tc61---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-por-estudante)
+  * [TC77 - Criação inválida de disciplina por usuário não logado](#tc62---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-usu%C3%A1rio-n%C3%A3o-logado)
+  * [TC78 - Criação inválida de disciplina com título inválido](#tc63---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-t%C3%ADtulo-inv%C3%A1lido)
+  * [TC79 - Criação inválida de disciplina com descrição inválida](#tc64---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-descri%C3%A7%C3%A3o-inv%C3%A1lida)
+  * [TC80 - Criação inválida de disciplina com curso inválido](#tc65---cria%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-com-curso-inv%C3%A1lido)
 
 * Deletar disciplina
-  * [TC66 - Deletar disciplina](#tc66---deletar-disciplina)
-  * [TC67 - Deleção inválida de disciplina por outro professor](#tc67---dele%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-por-outro-professor)
-  * [TC68 - Deleção inválida de disciplina por estudante](#tc-68---dele%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-por-estudante)
-  * [TC69 - Deleção inválida de disciplina inexistente](#tc69---dele%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-inexistente)
+  * [TC81 - Deletar disciplina](#tc66---deletar-disciplina)
+  * [TC82 - Deleção inválida de disciplina por outro professor](#tc67---dele%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-por-outro-professor)
+  * [TC83 - Deleção inválida de disciplina por estudante](#tc-68---dele%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-por-estudante)
+  * [TC84 - Deleção inválida de disciplina inexistente](#tc69---dele%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-inexistente)
 
-* Visualizar disciplina
+* Visualizar disciplina (TODO)
+  * [TC85 - Test found the discipline list not logged.]()
+  * [TC86 - Test found the discipline list logged.]()
+  * [TC87 - Test found the discipline list by student.]()
+  * [TC88 - Test found the own discipline.]()
+  * [TC89 - Test found the discipline without be logged.]()
+  * [TC90 - Test student found the discipline.]()
+  * [TC91 - Test found the specific discipline.]()
+  * [TC92 - Test to not found the specific discipline.]()
+  
+
 * Editar disciplina
+  * [TC93 - Editar própria disciplina]()
+  * [TC94 - Editar disciplina não logado]()
+  * [TC95 - Editar disciplina por aluno]()
+  * [TC96 - Editar disciplina com descrição vazia]()
+  * [TC97 - Editar disciplina com título vazio]()
+  * [TC98 - Encontrar disciplina que não existe]()
 
 # Casos de teste
 
@@ -4139,11 +4160,741 @@
   </tr>
 </table>
 
+<!--##########################################################################################################################################
+##############################################################################################################################################
 
+Core
+
+##############################################################################################################################################
+##############################################################################################################################################
+-->
+
+## Core
+
+### Criar notícia
+
+<!--##########################################################################################################################################################
+TC60 - Criação válida de notícia por administrador
+##########################################################################################################################################################-->
+
+#### TC60 - Criação válida de notícia por administrador
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td> O objetivo desse teste é criar uma notícia com sucesso.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Integração</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Administrador</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Administrador logado no sistema.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título da notícia: Alunos criam testes em Verival</li>
+        <li>Descrição: Os alunos do grupo 5 da disciplina de Verificação e Validação criaram testes para sua aplicação</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 201 CREATED</li>
+        <li>Mensagem: Notícia criada com sucesso!</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+<!--##########################################################################################################################################################
+TC61 - Criação inválida de notícia sem título
+##########################################################################################################################################################-->
+
+#### TC61 - Criação inválida de notícia sem título
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td> O objetivo desse teste é obter uma falha ao tentar criar uma notícia sem título.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Integração</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Administrador</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Administrador logado no sistema.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título da notícia: null</li>
+        <li>Descrição: Alunos são reprovados em Verival por não cumprir as exigências das disciplinas</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 400 BAD REQUEST</li>
+        <li>Mensagem: Notícia não pode ser criada por não possuir um título</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+<!--##########################################################################################################################################################
+Criação inválida de notícia sem descrição
+##########################################################################################################################################################-->
+
+#### TC62 - Criação inválida de notícia sem descrição
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td> O objetivo desse teste é obter uma falha ao tentar criar uma notícia sem descrição.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Integração</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Administrador</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Administrador logado no sistema.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título da notícia: Incêndio na FGA</li>
+        <li>Descrição: null</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 400 BAD REQUEST</li>
+        <li>Mensagem: Notícia não pode ser criada por não possuir uma descrição</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+<!--##########################################################################################################################################################
+Criação de notícia por usuário que não seja administrador
+##########################################################################################################################################################-->
+
+#### TC63 - Criação de notícia por usuário que não seja administrador
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td> O objetivo desse teste é obter uma falha ao tentar criar uma notícia sem descrição.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Integração</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>usuário, administrador, professor, aluno</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td> N/A </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Título da notícia: Incêndio na FGA</li>
+        <li>Descrição: O incêndio criminoso iniciou essa manhã e os alunos ainda estão tentando apagá-lo</li>
+        <li>Usuário Jeferson Migué como aluno</li>
+        <li>Usuário Software da Depressão como professor</li>
+        <li>Usuário Victor Arnaud como administrador</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 400 BAD REQUEST</li>
+        <li>Código: 400 BAD REQUEST</li>
+        <li>Código: 201 CREATED</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+### Deletar notícia
+
+<!--##########################################################################################################################################################
+TC64 - Deleção válida de notícia
+##########################################################################################################################################################-->
+
+#### TCXX - Deleção válida de notícia
+
+[Clique aqui para voltar ao índice](#Índice)
+
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td> O objetivo desse teste é deletar uma notícia com sucesso.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Integração</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Administrador</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Administrador logado no sistema.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Notícia válida</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+        <li>Código: 204 NO CONTENT</li>
+        <li>Mensagem: Notícia deletada com sucesso!</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+<!--##########################################################################################################################################################
+TCXX - Deleção inválida de notícia
+##########################################################################################################################################################-->
+
+#### TC65 - Deleção inválida de notícia
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td> O objetivo desse teste é obter uma falha ao tentar deletar uma notícia com um usuário sem permissão.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Integração</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>usuário, professor, aluno</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td> N/A </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Notícia</li>
+        <li>Usuário Jeferson Migué como aluno</li>
+        <li>Usuário Software da Depressão como professor</li>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 403 FORBIDDEN</li>
+        <li>Código: 403 FORBIDDEN</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+<!--##########################################################################################################################################################
+TCXX - Deleção de notícia não encontrada
+##########################################################################################################################################################-->
+
+#### TC66 - Deleção de notícia não encontrada
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td> O objetivo desse teste é obter uma falha ao tentar deletar uma notícia inexistente.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Integração</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>Administrador</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>
+      <ul>
+        <li>Administrador logado no sistema.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Notícia: null</li>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 404 NOT FOUND</li>
+        <li>Mensagem: Notícia não encontrada</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+### Visualizar notícia
+
+<!--##########################################################################################################################################################
+TCXX - Visualização de notícias disponíveis
+##########################################################################################################################################################-->
+
+#### TC67 - Visualização de notícias disponíveis
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td> O objetivo desse teste é visualizar com sucesso uma notícia disponível.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Integração</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>usuário</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Notícia válida</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 200 OK</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+<!--##########################################################################################################################################################
+TCXX - Visualização dos detalhes de uma notícia disponível
+##########################################################################################################################################################-->
+
+#### TC68 - Visualização dos detalhes de uma notícia disponível
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td> O objetivo desse teste é visualizar com sucesso detalhes de uma notícia disponível.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Integração</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>usuário</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Notícia válida</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 200 OK</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
+
+<!--##########################################################################################################################################################
+TCXX - Visualização dos detalhes de uma notícia indisponível
+##########################################################################################################################################################-->
+
+#### TC69 - Visualização dos detalhes de uma notícia indisponível
+
+[Clique aqui para voltar ao índice](#Índice)
+
+<table>
+  <tr>
+    <td>Objetivo</td>
+    <td> O objetivo desse teste é falhar ao tentar visualizar detalhes de uma notícia indisponível.
+    </td>
+  </tr>
+  <tr>
+    <td>Requisitos</td>
+    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Funcional</td>
+  </tr>
+  <tr>
+    <td>Nível</td>
+    <td>Integração</td>
+  </tr>
+  <tr>
+    <td>Técnica</td>
+    <td>Caixa preta</td>
+  </tr>
+  <tr>
+    <td>Ambiente</td>
+    <td>Desenvolvimento ou Teste</td>
+  </tr>
+  <tr>
+    <td>Atores participantes</td>
+    <td>usuário</td>
+  </tr>
+  <tr>
+    <td>Pré-Condições</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Entradas</td>
+    <td>
+      <ul>
+        <li>Notícia: null</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>Código: 404 NOT FOUND</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>OK</td>
+  </tr>
+  <tr>
+    <td>Defeito</td>
+    <td>N/A</td>
+  </tr>
+</table>
 
 ### Editar notícia
 
-#### TC01 - Editar notícia por admin
+#### TC70 - Editar notícia por admin
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -4200,7 +4951,7 @@
 
 
 
-#### TC02 - Editar notícia por não admin
+#### TC71 - Editar notícia por não admin
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -4258,7 +5009,7 @@
 
 
 
-#### TC03 - Editar notícia com título vazio
+#### TC72 - Editar notícia com título vazio
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -4316,7 +5067,7 @@
 
 
 
-#### TC04 - Editar notícia com descrição vazia
+#### TC73 - Editar notícia com descrição vazia
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -4372,10 +5123,7 @@
 </table>
 
 
-
-
-
-#### TC05 - Encontrar notícia que não existe
+#### TC74 - Encontrar notícia que não existe
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -4443,7 +5191,7 @@ Disciplina
 ### Criar disciplina
 
 
-#### TC60 - Criar disciplina
+#### TC75 - Criar disciplina
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -4522,7 +5270,7 @@ Disciplina
   </tr>
 </table>
 
-#### TC61 - Criação inválida de disciplina por estudante
+#### TC76 - Criação inválida de disciplina por estudante
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -4601,7 +5349,7 @@ Disciplina
   </tr>
 </table>
 
-#### TC62 - Criação inválida de disciplina com usuário não logado
+#### TC77 - Criação inválida de disciplina com usuário não logado
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -4674,7 +5422,7 @@ Disciplina
   </tr>
 </table>
 
-#### TC63 - Criação inválida de disciplina com título inválido
+#### TC78 - Criação inválida de disciplina com título inválido
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -4753,7 +5501,7 @@ Disciplina
   </tr>
 </table>
 
-#### TC64 - Criação inválida de disciplina com descrição inválida
+#### TC79 - Criação inválida de disciplina com descrição inválida
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -4832,7 +5580,7 @@ Disciplina
   </tr>
 </table>
 
-#### TC65 - Criação inválida de disciplina com curso inválido
+#### TC80 - Criação inválida de disciplina com curso inválido
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -4913,7 +5661,7 @@ Disciplina
 
 ### Deletar disciplina
 
-#### TC66 - Deletar disciplina
+#### TC81 - Deletar disciplina
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -4979,7 +5727,7 @@ Disciplina
   </tr>
 </table>
 
-#### TC67 - Deleção inválida de disciplina por outro professor
+#### TC82 - Deleção inválida de disciplina por outro professor
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -5046,7 +5794,7 @@ Disciplina
   </tr>
 </table>
 
-#### TC 68 - Deleção inválida de disciplina por estudante
+#### TC 83 - Deleção inválida de disciplina por estudante
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -5113,7 +5861,7 @@ Disciplina
   </tr>
 </table>
 
-#### TC69 - Deleção inválida de disciplina inexistente
+#### TC84 - Deleção inválida de disciplina inexistente
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -5181,8 +5929,7 @@ Disciplina
 
 ### Editar disciplina
 
-
-#### TC01 - Editar própria disciplina
+#### TC93 - Editar própria disciplina
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -5238,10 +5985,7 @@ Disciplina
 </table>
 
 
-
-
-
-#### TC02 - Editar disciplina não logado
+#### TC94 - Editar disciplina não logado
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -5299,7 +6043,7 @@ Disciplina
 
 
 
-#### TC03 - Editar disciplina por aluno
+#### TC95 - Editar disciplina por aluno
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -5355,10 +6099,7 @@ Disciplina
 </table>
 
 
-
-
-
-#### TC04 - Editar disciplina com descrição vazia
+#### TC96 - Editar disciplina com descrição vazia
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -5416,7 +6157,7 @@ Disciplina
 
 
 
-#### TC05 - Editar disciplina com título vazio
+#### TC97 - Editar disciplina com título vazio
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -5474,7 +6215,7 @@ Disciplina
 
 
 
-#### TC06 - Encontrar disciplina que não existe
+#### TC98 - Encontrar disciplina que não existe
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -5518,739 +6259,6 @@ Disciplina
   <tr>
     <td>Saídas</td>
     <td>Código: 404 NOT FOUND</td>
-  </tr>
-  <tr>
-    <td>Status</td>
-    <td>OK</td>
-  </tr>
-  <tr>
-    <td>Defeito</td>
-    <td>N/A</td>
-  </tr>
-</table>
-
-
-<!--##########################################################################################################################################
-##############################################################################################################################################
-
-Core
-
-##############################################################################################################################################
-##############################################################################################################################################
--->
-
-## Core
-
-### Criar notícia
-
-<!--##########################################################################################################################################################
-TCXX - Criação válida de notícia por administrador
-##########################################################################################################################################################-->
-
-#### TCXX - Criação válida de notícia por administrador
-
-[Clique aqui para voltar ao índice](#Índice)
-
-<table>
-  <tr>
-    <td>Objetivo</td>
-    <td> O objetivo desse teste é criar uma notícia com sucesso.
-    </td>
-  </tr>
-  <tr>
-    <td>Requisitos</td>
-    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
-  </tr>
-  <tr>
-    <td>Foco de qualidade</td>
-    <td>Funcional</td>
-  </tr>
-  <tr>
-    <td>Nível</td>
-    <td>Integração</td>
-  </tr>
-  <tr>
-    <td>Técnica</td>
-    <td>Caixa preta</td>
-  </tr>
-  <tr>
-    <td>Ambiente</td>
-    <td>Desenvolvimento ou Teste</td>
-  </tr>
-  <tr>
-    <td>Atores participantes</td>
-    <td>Administrador</td>
-  </tr>
-  <tr>
-    <td>Pré-Condições</td>
-    <td>
-      <ul>
-        <li>Administrador logado no sistema.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Entradas</td>
-    <td>
-      <ul>
-        <li>Título da notícia: Alunos criam testes em Verival</li>
-        <li>Descrição: Os alunos do grupo 5 da disciplina de Verificação e Validação criaram testes para sua aplicação</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Saídas</td>
-    <td>
-      <ul>
-        <li>Código: 201 CREATED</li>
-        <li>Mensagem: Notícia criada com sucesso!</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Status</td>
-    <td>OK</td>
-  </tr>
-  <tr>
-    <td>Defeito</td>
-    <td>N/A</td>
-  </tr>
-</table>
-
-<!--##########################################################################################################################################################
-TCXX - Criação inválida de notícia sem título
-##########################################################################################################################################################-->
-
-#### TCXX - Criação inválida de notícia sem título
-
-[Clique aqui para voltar ao índice](#Índice)
-
-<table>
-  <tr>
-    <td>Objetivo</td>
-    <td> O objetivo desse teste é obter uma falha ao tentar criar uma notícia sem título.
-    </td>
-  </tr>
-  <tr>
-    <td>Requisitos</td>
-    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
-  </tr>
-  <tr>
-    <td>Foco de qualidade</td>
-    <td>Funcional</td>
-  </tr>
-  <tr>
-    <td>Nível</td>
-    <td>Integração</td>
-  </tr>
-  <tr>
-    <td>Técnica</td>
-    <td>Caixa preta</td>
-  </tr>
-  <tr>
-    <td>Ambiente</td>
-    <td>Desenvolvimento ou Teste</td>
-  </tr>
-  <tr>
-    <td>Atores participantes</td>
-    <td>Administrador</td>
-  </tr>
-  <tr>
-    <td>Pré-Condições</td>
-    <td>
-      <ul>
-        <li>Administrador logado no sistema.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Entradas</td>
-    <td>
-      <ul>
-        <li>Título da notícia: null</li>
-        <li>Descrição: Alunos são reprovados em Verival por não cumprir as exigências das disciplinas</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Saídas</td>
-    <td>
-      <ul>
-        <li>Código: 400 BAD REQUEST</li>
-        <li>Mensagem: Notícia não pode ser criada por não possuir um título</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Status</td>
-    <td>OK</td>
-  </tr>
-  <tr>
-    <td>Defeito</td>
-    <td>N/A</td>
-  </tr>
-</table>
-
-<!--##########################################################################################################################################################
-Criação inválida de notícia sem descrição
-##########################################################################################################################################################-->
-
-#### TCXX - Criação inválida de notícia sem descrição
-
-[Clique aqui para voltar ao índice](#Índice)
-
-<table>
-  <tr>
-    <td>Objetivo</td>
-    <td> O objetivo desse teste é obter uma falha ao tentar criar uma notícia sem descrição.
-    </td>
-  </tr>
-  <tr>
-    <td>Requisitos</td>
-    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
-  </tr>
-  <tr>
-    <td>Foco de qualidade</td>
-    <td>Funcional</td>
-  </tr>
-  <tr>
-    <td>Nível</td>
-    <td>Integração</td>
-  </tr>
-  <tr>
-    <td>Técnica</td>
-    <td>Caixa preta</td>
-  </tr>
-  <tr>
-    <td>Ambiente</td>
-    <td>Desenvolvimento ou Teste</td>
-  </tr>
-  <tr>
-    <td>Atores participantes</td>
-    <td>Administrador</td>
-  </tr>
-  <tr>
-    <td>Pré-Condições</td>
-    <td>
-      <ul>
-        <li>Administrador logado no sistema.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Entradas</td>
-    <td>
-      <ul>
-        <li>Título da notícia: Incêndio na FGA</li>
-        <li>Descrição: null</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Saídas</td>
-    <td>
-      <ul>
-        <li>Código: 400 BAD REQUEST</li>
-        <li>Mensagem: Notícia não pode ser criada por não possuir uma descrição</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Status</td>
-    <td>OK</td>
-  </tr>
-  <tr>
-    <td>Defeito</td>
-    <td>N/A</td>
-  </tr>
-</table>
-
-<!--##########################################################################################################################################################
-Criação de notícia por usuário que não seja administrador
-##########################################################################################################################################################-->
-
-#### TCXX - Criação de notícia por usuário que não seja administrador
-
-[Clique aqui para voltar ao índice](#Índice)
-
-<table>
-  <tr>
-    <td>Objetivo</td>
-    <td> O objetivo desse teste é obter uma falha ao tentar criar uma notícia sem descrição.
-    </td>
-  </tr>
-  <tr>
-    <td>Requisitos</td>
-    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
-  </tr>
-  <tr>
-    <td>Foco de qualidade</td>
-    <td>Funcional</td>
-  </tr>
-  <tr>
-    <td>Nível</td>
-    <td>Integração</td>
-  </tr>
-  <tr>
-    <td>Técnica</td>
-    <td>Caixa preta</td>
-  </tr>
-  <tr>
-    <td>Ambiente</td>
-    <td>Desenvolvimento ou Teste</td>
-  </tr>
-  <tr>
-    <td>Atores participantes</td>
-    <td>usuário, administrador, professor, aluno</td>
-  </tr>
-  <tr>
-    <td>Pré-Condições</td>
-    <td> N/A </td>
-  </tr>
-  <tr>
-    <td>Entradas</td>
-    <td>
-      <ul>
-        <li>Título da notícia: Incêndio na FGA</li>
-        <li>Descrição: O incêndio criminoso iniciou essa manhã e os alunos ainda estão tentando apagá-lo</li>
-        <li>Usuário Jeferson Migué como aluno</li>
-        <li>Usuário Software da Depressão como professor</li>
-        <li>Usuário Victor Arnaud como administrador</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Saídas</td>
-    <td>
-      <ul>
-        <li>Código: 400 BAD REQUEST</li>
-        <li>Código: 400 BAD REQUEST</li>
-        <li>Código: 201 CREATED</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Status</td>
-    <td>OK</td>
-  </tr>
-  <tr>
-    <td>Defeito</td>
-    <td>N/A</td>
-  </tr>
-</table>
-
-### Deletar notícia
-
-<!--##########################################################################################################################################################
-TCXX - Deleção válida de notícia
-##########################################################################################################################################################-->
-
-#### TCXX - Deleção válida de notícia
-
-[Clique aqui para voltar ao índice](#Índice)
-
-
-<table>
-  <tr>
-    <td>Objetivo</td>
-    <td> O objetivo desse teste é deletar uma notícia com sucesso.
-    </td>
-  </tr>
-  <tr>
-    <td>Requisitos</td>
-    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
-  </tr>
-  <tr>
-    <td>Foco de qualidade</td>
-    <td>Funcional</td>
-  </tr>
-  <tr>
-    <td>Nível</td>
-    <td>Integração</td>
-  </tr>
-  <tr>
-    <td>Técnica</td>
-    <td>Caixa preta</td>
-  </tr>
-  <tr>
-    <td>Ambiente</td>
-    <td>Desenvolvimento ou Teste</td>
-  </tr>
-  <tr>
-    <td>Atores participantes</td>
-    <td>Administrador</td>
-  </tr>
-  <tr>
-    <td>Pré-Condições</td>
-    <td>
-      <ul>
-        <li>Administrador logado no sistema.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Entradas</td>
-    <td>
-      <ul>
-        <li>Notícia válida</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Saídas</td>
-    <td>
-        <li>Código: 204 NO CONTENT</li>
-        <li>Mensagem: Notícia deletada com sucesso!</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Status</td>
-    <td>OK</td>
-  </tr>
-  <tr>
-    <td>Defeito</td>
-    <td>N/A</td>
-  </tr>
-</table>
-
-<!--##########################################################################################################################################################
-TCXX - Deleção inválida de notícia
-##########################################################################################################################################################-->
-
-#### TCXX - Deleção inválida de notícia
-
-[Clique aqui para voltar ao índice](#Índice)
-
-<table>
-  <tr>
-    <td>Objetivo</td>
-    <td> O objetivo desse teste é obter uma falha ao tentar deletar uma notícia com um usuário sem permissão.
-    </td>
-  </tr>
-  <tr>
-    <td>Requisitos</td>
-    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
-  </tr>
-  <tr>
-    <td>Foco de qualidade</td>
-    <td>Funcional</td>
-  </tr>
-  <tr>
-    <td>Nível</td>
-    <td>Integração</td>
-  </tr>
-  <tr>
-    <td>Técnica</td>
-    <td>Caixa preta</td>
-  </tr>
-  <tr>
-    <td>Ambiente</td>
-    <td>Desenvolvimento ou Teste</td>
-  </tr>
-  <tr>
-    <td>Atores participantes</td>
-    <td>usuário, professor, aluno</td>
-  </tr>
-  <tr>
-    <td>Pré-Condições</td>
-    <td> N/A </td>
-  </tr>
-  <tr>
-    <td>Entradas</td>
-    <td>
-      <ul>
-        <li>Notícia</li>
-        <li>Usuário Jeferson Migué como aluno</li>
-        <li>Usuário Software da Depressão como professor</li>
-    </td>
-  </tr>
-  <tr>
-    <td>Saídas</td>
-    <td>
-      <ul>
-        <li>Código: 403 FORBIDDEN</li>
-        <li>Código: 403 FORBIDDEN</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Status</td>
-    <td>OK</td>
-  </tr>
-  <tr>
-    <td>Defeito</td>
-    <td>N/A</td>
-  </tr>
-</table>
-
-<!--##########################################################################################################################################################
-TCXX - Deleção de notícia não encontrada
-##########################################################################################################################################################-->
-
-#### TCXX - Deleção de notícia não encontrada
-
-[Clique aqui para voltar ao índice](#Índice)
-
-<table>
-  <tr>
-    <td>Objetivo</td>
-    <td> O objetivo desse teste é obter uma falha ao tentar deletar uma notícia inexistente.
-    </td>
-  </tr>
-  <tr>
-    <td>Requisitos</td>
-    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
-  </tr>
-  <tr>
-    <td>Foco de qualidade</td>
-    <td>Funcional</td>
-  </tr>
-  <tr>
-    <td>Nível</td>
-    <td>Integração</td>
-  </tr>
-  <tr>
-    <td>Técnica</td>
-    <td>Caixa preta</td>
-  </tr>
-  <tr>
-    <td>Ambiente</td>
-    <td>Desenvolvimento ou Teste</td>
-  </tr>
-  <tr>
-    <td>Atores participantes</td>
-    <td>Administrador</td>
-  </tr>
-  <tr>
-    <td>Pré-Condições</td>
-    <td>
-      <ul>
-        <li>Administrador logado no sistema.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Entradas</td>
-    <td>
-      <ul>
-        <li>Notícia: null</li>
-    </td>
-  </tr>
-  <tr>
-    <td>Saídas</td>
-    <td>
-      <ul>
-        <li>Código: 404 NOT FOUND</li>
-        <li>Mensagem: Notícia não encontrada</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Status</td>
-    <td>OK</td>
-  </tr>
-  <tr>
-    <td>Defeito</td>
-    <td>N/A</td>
-  </tr>
-</table>
-
-### Visualizar notícia
-
-<!--##########################################################################################################################################################
-TCXX - Visualização de notícias disponíveis
-##########################################################################################################################################################-->
-
-#### TCXX - Visualização de notícias disponíveis
-
-[Clique aqui para voltar ao índice](#Índice)
-
-<table>
-  <tr>
-    <td>Objetivo</td>
-    <td> O objetivo desse teste é visualizar com sucesso uma notícia disponível.
-    </td>
-  </tr>
-  <tr>
-    <td>Requisitos</td>
-    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
-  </tr>
-  <tr>
-    <td>Foco de qualidade</td>
-    <td>Funcional</td>
-  </tr>
-  <tr>
-    <td>Nível</td>
-    <td>Integração</td>
-  </tr>
-  <tr>
-    <td>Técnica</td>
-    <td>Caixa preta</td>
-  </tr>
-  <tr>
-    <td>Ambiente</td>
-    <td>Desenvolvimento ou Teste</td>
-  </tr>
-  <tr>
-    <td>Atores participantes</td>
-    <td>usuário</td>
-  </tr>
-  <tr>
-    <td>Pré-Condições</td>
-    <td>N/A</td>
-  </tr>
-  <tr>
-    <td>Entradas</td>
-    <td>
-      <ul>
-        <li>Notícia válida</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Saídas</td>
-    <td>
-      <ul>
-        <li>Código: 200 OK</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Status</td>
-    <td>OK</td>
-  </tr>
-  <tr>
-    <td>Defeito</td>
-    <td>N/A</td>
-  </tr>
-</table>
-
-<!--##########################################################################################################################################################
-TCXX - Visualização dos detalhes de uma notícia disponível
-##########################################################################################################################################################-->
-
-#### TCXX - Visualização dos detalhes de uma notícia disponível
-
-[Clique aqui para voltar ao índice](#Índice)
-
-<table>
-  <tr>
-    <td>Objetivo</td>
-    <td> O objetivo desse teste é visualizar com sucesso detalhes de uma notícia disponível.
-    </td>
-  </tr>
-  <tr>
-    <td>Requisitos</td>
-    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
-  </tr>
-  <tr>
-    <td>Foco de qualidade</td>
-    <td>Funcional</td>
-  </tr>
-  <tr>
-    <td>Nível</td>
-    <td>Integração</td>
-  </tr>
-  <tr>
-    <td>Técnica</td>
-    <td>Caixa preta</td>
-  </tr>
-  <tr>
-    <td>Ambiente</td>
-    <td>Desenvolvimento ou Teste</td>
-  </tr>
-  <tr>
-    <td>Atores participantes</td>
-    <td>usuário</td>
-  </tr>
-  <tr>
-    <td>Pré-Condições</td>
-    <td>N/A</td>
-  </tr>
-  <tr>
-    <td>Entradas</td>
-    <td>
-      <ul>
-        <li>Notícia válida</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Saídas</td>
-    <td>
-      <ul>
-        <li>Código: 200 OK</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Status</td>
-    <td>OK</td>
-  </tr>
-  <tr>
-    <td>Defeito</td>
-    <td>N/A</td>
-  </tr>
-</table>
-
-<!--##########################################################################################################################################################
-TCXX - Visualização dos detalhes de uma notícia indisponível
-##########################################################################################################################################################-->
-
-#### TCXX - Visualização dos detalhes de uma notícia indisponível
-
-[Clique aqui para voltar ao índice](#Índice)
-
-<table>
-  <tr>
-    <td>Objetivo</td>
-    <td> O objetivo desse teste é falhar ao tentar visualizar detalhes de uma notícia indisponível.
-    </td>
-  </tr>
-  <tr>
-    <td>Requisitos</td>
-    <td><!--[US04] Eu como usuário desejo visualizar as minhas informações-->.</td>
-  </tr>
-  <tr>
-    <td>Foco de qualidade</td>
-    <td>Funcional</td>
-  </tr>
-  <tr>
-    <td>Nível</td>
-    <td>Integração</td>
-  </tr>
-  <tr>
-    <td>Técnica</td>
-    <td>Caixa preta</td>
-  </tr>
-  <tr>
-    <td>Ambiente</td>
-    <td>Desenvolvimento ou Teste</td>
-  </tr>
-  <tr>
-    <td>Atores participantes</td>
-    <td>usuário</td>
-  </tr>
-  <tr>
-    <td>Pré-Condições</td>
-    <td>N/A</td>
-  </tr>
-  <tr>
-    <td>Entradas</td>
-    <td>
-      <ul>
-        <li>Notícia: null</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Saídas</td>
-    <td>
-      <ul>
-        <li>Código: 404 NOT FOUND</li>
-      </ul>
-    </td>
   </tr>
   <tr>
     <td>Status</td>
