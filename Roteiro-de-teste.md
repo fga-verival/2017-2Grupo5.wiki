@@ -119,9 +119,6 @@
   * [TC83 - Deleção inválida de disciplina por estudante](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc83---dele%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-por-estudante)
   * [TC84 - Deleção inválida de disciplina inexistente](https://github.com/fga-verival/2017-2Grupo5/wiki/Roteiro-de-teste#tc84---dele%C3%A7%C3%A3o-inv%C3%A1lida-de-disciplina-inexistente)
 
-* Visualizar disciplina (TODO)
-  * [TC85 - TC92]()
-
 <!--
   * [TC85 - Test found the discipline list not logged.]()
   * [TC86 - Test found the discipline list logged.]()
