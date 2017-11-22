@@ -2066,7 +2066,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US21] - Eu como professor, desejo criar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -2140,7 +2140,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US21] - Eu como professor, desejo criar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -2214,7 +2214,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US21] - Eu como professor, desejo criar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -2288,7 +2288,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US21] - Eu como professor, desejo criar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -2362,7 +2362,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US21] - Eu como professor, desejo criar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -2436,7 +2436,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US21] - Eu como professor, desejo criar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -2510,7 +2510,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US21] - Eu como professor, desejo criar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -2584,7 +2584,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US21] - Eu como professor, desejo criar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -2658,7 +2658,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US21] - Eu como professor, desejo criar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -2732,7 +2732,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US21] - Eu como professor, desejo criar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -2808,7 +2808,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US24] - Eu como professor, desejo deletar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -2874,7 +2874,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US24] - Eu como professor, desejo deletar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -2941,7 +2941,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US24] - Eu como professor, desejo deletar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -3007,7 +3007,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US24] - Eu como professor, desejo deletar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -3073,7 +3073,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US24] - Eu como professor, desejo deletar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -3141,7 +3141,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US23] - Eu como professor, desejo visualizar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -3208,7 +3208,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US23] - Eu como professor, desejo visualizar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -3275,7 +3275,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US23] - Eu como professor, desejo visualizar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -3341,7 +3341,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US23] - Eu como professor, desejo visualizar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -3407,7 +3407,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US23] - Eu como professor, desejo visualizar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -3473,7 +3473,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US23] - Eu como professor, desejo visualizar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -3539,7 +3539,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US23] - Eu como professor, desejo visualizar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -3605,7 +3605,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US23] - Eu como professor, desejo visualizar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -3673,7 +3673,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US22] - Eu como professor, desejo editar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -3733,7 +3733,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US22] - Eu como professor, desejo editar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -3788,7 +3788,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US22] - Eu como professor, desejo editar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -3843,7 +3843,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US22] - Eu como professor, desejo editar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -3898,7 +3898,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US22] - Eu como professor, desejo editar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -3953,7 +3953,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US22] - Eu como professor, desejo editar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -4008,7 +4008,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US22] - Eu como professor, desejo editar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -4063,7 +4063,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US22] - Eu como professor, desejo editar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
@@ -4118,7 +4118,7 @@
   </tr>
   <tr>
     <td>Requisitos</td>
-    <td></td>
+    <td>[US22] - Eu como professor, desejo editar turmas de uma determinada disciplina que irei ministrar</td>
   </tr>
   <tr>
     <td>Foco de qualidade</td>
