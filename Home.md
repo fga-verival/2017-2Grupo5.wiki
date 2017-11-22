@@ -1,6 +1,6 @@
 # Grupo 05 wiki
 
-Grupo 05 - VeV 2017/2
+Grupo 05 - Verificação e Validação de Software 2017/2
 
 ## 1. Integrantes
 
@@ -31,7 +31,7 @@ Plano de gerenciamento de Verificação e Validação
 
 ### 2.3 Objetivos
 
-<p align = "justify">Criar um plano de Verificação e Validação tendo como base o MPS.Br para o contexto do Software PGTBL - Plataforma gerenciadora de TBLs e documentar o roteiro de teste para sua implementação.
+<p align = "justify">Criar um plano de Verificação e Validação tendo como base o MPS.Br para o contexto do Software PGTBL - Plataforma Gerenciadora de TBLs e documentar o roteiro de teste para sua implementação.
 
 ### 2.4 Questões de pesquisa
 
